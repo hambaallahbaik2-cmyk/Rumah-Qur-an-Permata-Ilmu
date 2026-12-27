@@ -56,7 +56,7 @@
             
             <div class="hidden md:flex items-center space-x-7 text-white font-medium text-sm">
                 <a href="#beranda" class="hover:text-gold transition duration-300">Beranda</a>
-                <a href="#pendaftaran" class="hover:text-gold transition duration-300">Daftar</a>
+                <a href="#kegiatan" class="hover:text-gold transition duration-300">Berita</a>
                 <a href="#galeri" class="hover:text-gold transition duration-300">Galeri</a>
                 <a href="#brosur" class="hover:text-gold transition duration-300">Brosur PPDB</a>
                 <a href="#faq" class="hover:text-gold transition duration-300">FAQ</a>
@@ -73,7 +73,7 @@
 
         <div id="mobile-menu" class="hidden md:hidden bg-gray-900 text-white px-6 pt-4 pb-6 mt-4 rounded-2xl shadow-2xl border border-gray-700 absolute left-4 right-4 z-50">
             <a href="#beranda" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Beranda</a>
-            <a href="#pendaftaran" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Pendaftaran Online</a>
+            <a href="#kegiatan" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Berita</a>
             <a href="#galeri" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Galeri Santri</a>
             <a href="#brosur" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Brosur PPDB</a>
             <a href="#faq" class="block hover:text-gold transition mobile-link py-3 mb-4">Tanya Jawab (FAQ)</a>
@@ -113,7 +113,7 @@
             <p class="text-lg md:text-xl mb-10 font-light opacity-90 max-w-2xl mx-auto leading-relaxed drop-shadow-md">Program Beasiswa Tahfidz Al-Qur'an & Ilmu Syar'i (Setara SMA).</p>
             
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#pendaftaran" class="bg-gold hover-bg-gold text-black font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 shadow-[0_10px_20px_rgba(212,175,55,0.3)] inline-block text-lg">Daftar Sekarang</a>
+                <a href="#brosur" class="bg-gold hover-bg-gold text-black font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 shadow-[0_10px_20px_rgba(212,175,55,0.3)] inline-block text-lg">Informasi Pendaftaran</a>
                 <a href="#galeri" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 inline-block text-lg"><i class="fas fa-play-circle mr-2"></i>Lihat Galeri</a>
             </div>
         </div>
@@ -141,7 +141,7 @@
     </section>
 
     <!-- Brosur Pendaftaran -->
-    <section id="brosur" class="py-24 px-4 bg-gray-50 mt-10 border-b border-gray-100">
+    <section id="brosur" class="py-24 px-4 bg-gray-50 mt-10">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-green-800 mb-4">Informasi PPDB <span class="text-yellow-600">2027/2028</span></h2>
@@ -195,87 +195,17 @@
                                 <li>Tidak Memiliki Penyakit Menular</li>
                             </ul>
                         </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Formulir Pendaftaran Online -->
-    <section id="pendaftaran" class="py-24 px-4 bg-white">
-        <div class="container mx-auto max-w-4xl">
-            <div class="text-center mb-12">
-                <p class="text-sm font-bold text-yellow-600 tracking-widest uppercase mb-3">Daftar Sekarang</p>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-800 mb-4">Formulir Pendaftaran Online</h2>
-                <p class="text-gray-600 text-lg">Isi formulir di bawah ini, data akan otomatis terkirim rapi ke WhatsApp Admin.</p>
-            </div>
-            
-            <div class="bg-white rounded-[2rem] shadow-2xl p-8 md:p-12 border border-gray-100 relative overflow-hidden">
-                <div class="absolute top-0 right-0 w-40 h-40 bg-green-50 rounded-bl-full -z-10"></div>
-                <div class="absolute bottom-0 left-0 w-32 h-32 bg-yellow-50 rounded-tr-full -z-10"></div>
-                
-                <form id="waForm" onsubmit="kirimWhatsApp(event)" class="space-y-6 relative z-10">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div>
-                            <label class="block text-green-800 font-bold mb-2">Nama Lengkap Santri</label>
-                            <input type="text" id="wa_nama" required class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Masukkan nama lengkap...">
-                        </div>
-                        <div>
-                            <label class="block text-green-800 font-bold mb-2">Tempat, Tanggal Lahir</label>
-                            <input type="text" id="wa_ttl" required class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Cth: Sidoarjo, 17 Agustus 2010">
-                        </div>
-                        <div>
-                            <label class="block text-green-800 font-bold mb-2">Pendidikan Terakhir</label>
-                            <select id="wa_pendidikan" required class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white cursor-pointer">
-                                <option value="">-- Pilih Pendidikan --</option>
-                                <option value="SD / Sederajat">Lulus SD / Sederajat</option>
-                                <option value="SMP / Sederajat">Lulus SMP / Sederajat</option>
-                                <option value="Lainnya">Lainnya</option>
-                            </select>
-                        </div>
-                        <div>
-                            <label class="block text-green-800 font-bold mb-2">Nomor WhatsApp Aktif</label>
-                            <input type="tel" id="wa_nohp" required pattern="[0-9+\-\s]{10,16}" class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Cth: 081234567890">
-                        </div>
-                        <div>
-                            <label class="block text-green-800 font-bold mb-2">Nama Ayah</label>
-                            <input type="text" id="wa_ayah" required class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Masukkan nama lengkap ayah...">
-                        </div>
-                        <div>
-                            <label class="block text-green-800 font-bold mb-2">Nama Ibu</label>
-                            <input type="text" id="wa_ibu" required class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Masukkan nama lengkap ibu...">
+                        <div class="flex flex-col sm:flex-row gap-4 mt-6">
+                            <a href="https://wa.me/6285649265017" target="_blank" class="w-full text-center bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-6 rounded-xl shadow-lg transition transform hover:-translate-y-1"><i class="fab fa-whatsapp text-xl mr-2"></i> Daftar Via WhatsApp</a>
                         </div>
                     </div>
-                    
-                    <div>
-                        <label class="block text-green-800 font-bold mb-2">Alamat Domisili Lengkap</label>
-                        <textarea id="wa_alamat" required rows="3" class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Masukkan alamat lengkap RT/RW, Desa, Kecamatan, Kota..."></textarea>
-                    </div>
-                    
-                    <div class="pt-6">
-                        <button type="submit" class="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-extrabold text-xl py-4 rounded-xl shadow-[0_10px_20px_rgba(37,211,102,0.3)] transition transform hover:-translate-y-1 flex justify-center items-center gap-3">
-                            <i class="fab fa-whatsapp text-3xl"></i> Kirim Data Pendaftaran
-                        </button>
-                    </div>
-                </form>
-
-                <!-- Kotak Gabung Grup WA (Muncul otomatis setelah kirim data) -->
-                <div id="grup-wa-box" class="hidden mt-8 bg-green-50 border-2 border-green-200 rounded-2xl p-6 text-center relative z-10">
-                    <div class="w-12 h-12 bg-green-600 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-2xl">
-                        <i class="fas fa-users"></i>
-                    </div>
-                    <h3 class="text-xl font-bold text-green-900 mb-2">Langkah Terakhir: Gabung Grup Informasi PPDB</h3>
-                    <p class="text-gray-700 mb-5 text-sm md:text-base">Setelah mengirim pesan pendaftaran ke Admin, silakan klik tombol di bawah ini untuk masuk ke grup WhatsApp informasi pendaftaran santri baru.</p>
-                    <a id="grup-wa-link" href="https://chat.whatsapp.com/CKHqh4rYWQBHW2vgIKyMgn?s=cl&p=a&iam=2" target="_blank" class="inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebd5a] text-white font-bold py-3.5 px-8 rounded-full shadow-lg transition transform hover:scale-105">
-                        <i class="fab fa-whatsapp text-2xl"></i> Gabung Grup WhatsApp
-                    </a>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Galeri Dokumentasi Santri (Total 10 Foto) -->
-    <section id="galeri" class="py-20 px-4 bg-gray-50 border-t border-gray-100">
+    <section id="galeri" class="py-20 px-4 bg-white border-t border-gray-100">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-12">
                 <p class="text-sm font-bold text-yellow-600 tracking-widest uppercase mb-3">Dokumentasi</p>
@@ -378,7 +308,7 @@
     </section>
 
     <!-- 3. Bagian Tanya Jawab (FAQ) -->
-    <section id="faq" class="py-20 px-4 bg-white border-t border-gray-100">
+    <section id="faq" class="py-20 px-4 bg-gray-50 border-t border-gray-100">
         <div class="container mx-auto max-w-4xl">
             <div class="text-center mb-12">
                 <p class="text-sm font-bold text-yellow-600 tracking-widest uppercase mb-3">Tanya Jawab</p>
@@ -514,9 +444,6 @@
 
     <!-- Script Javascript Utama -->
     <script>
-        // Tautan Grup WhatsApp PPDB
-        const LINK_GRUP_WA = "https://chat.whatsapp.com/CKHqh4rYWQBHW2vgIKyMgn?s=cl&p=a&iam=2";
-
         // Menu Mobile
         const btn = document.getElementById('mobile-btn');
         const menu = document.getElementById('mobile-menu');
@@ -607,33 +534,6 @@
         
         if(counters.length > 0) {
             observer.observe(counters[0].parentElement.parentElement);
-        }
-
-        // Kirim Data Formulir ke WhatsApp Admin 1 & Munculkan Tombol Grup WA
-        function kirimWhatsApp(event) {
-            event.preventDefault();
-            
-            const nama = document.getElementById('wa_nama').value;
-            const ttl = document.getElementById('wa_ttl').value;
-            const pendidikan = document.getElementById('wa_pendidikan').value;
-            const nohp = document.getElementById('wa_nohp').value;
-            const ayah = document.getElementById('wa_ayah').value;
-            const ibu = document.getElementById('wa_ibu').value;
-            const alamat = document.getElementById('wa_alamat').value;
-            
-            const pesan = `Assalamu'alaikum Warahmatullahi Wabarakatuh,\n\nUstadz, saya bermaksud untuk mendaftarkan ananda di Rumah Qur'an Permata Ilmu. Berikut adalah data diri santri:\n\n*Nama Lengkap:* ${nama}\n*Tempat, Tgl Lahir:* ${ttl}\n*Pendidikan Terakhir:* ${pendidikan}\n*Nomor WhatsApp:* ${nohp}\n*Nama Ayah:* ${ayah}\n*Nama Ibu:* ${ibu}\n*Alamat Lengkap:* ${alamat}\n\nMohon arahan dan informasi selanjutnya mengenai pendaftaran ini. Jazakumullah khairan.`;
-            
-            const urlWhatsApp = `https://wa.me/6285649265017?text=${encodeURIComponent(pesan)}`;
-            window.open(urlWhatsApp, '_blank');
-
-            // Tampilkan kotak Gabung Grup WA
-            if (LINK_GRUP_WA.trim() !== "") {
-                const grupBox = document.getElementById('grup-wa-box');
-                const grupLink = document.getElementById('grup-wa-link');
-                grupLink.href = LINK_GRUP_WA;
-                grupBox.classList.remove('hidden');
-                grupBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            }
         }
     </script>
 </body>
