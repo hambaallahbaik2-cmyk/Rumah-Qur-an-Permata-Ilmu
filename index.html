@@ -56,7 +56,7 @@
             
             <div class="hidden md:flex items-center space-x-7 text-white font-medium text-sm">
                 <a href="#beranda" class="hover:text-gold transition duration-300">Beranda</a>
-                <a href="#kegiatan" class="hover:text-gold transition duration-300">Berita</a>
+                <a href="#pendaftaran" class="hover:text-gold transition duration-300">Daftar</a>
                 <a href="#galeri" class="hover:text-gold transition duration-300">Galeri</a>
                 <a href="#brosur" class="hover:text-gold transition duration-300">Brosur PPDB</a>
                 <a href="#faq" class="hover:text-gold transition duration-300">FAQ</a>
@@ -73,7 +73,7 @@
 
         <div id="mobile-menu" class="hidden md:hidden bg-gray-900 text-white px-6 pt-4 pb-6 mt-4 rounded-2xl shadow-2xl border border-gray-700 absolute left-4 right-4 z-50">
             <a href="#beranda" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Beranda</a>
-            <a href="#kegiatan" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Berita</a>
+            <a href="#pendaftaran" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Pendaftaran Online</a>
             <a href="#galeri" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Galeri Santri</a>
             <a href="#brosur" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Brosur PPDB</a>
             <a href="#faq" class="block hover:text-gold transition mobile-link py-3 mb-4">Tanya Jawab (FAQ)</a>
@@ -103,7 +103,7 @@
             
             <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight mt-2 drop-shadow-xl">Mencetak Generasi Qurani,<br><span class="text-gold drop-shadow-md">Berilmu & Berkarakter</span></h2>
             
-            <!-- Tambahan Kotak Dalil Hadits -->
+            <!-- Kotak Dalil Hadits -->
             <div class="my-10 bg-black/40 backdrop-blur-sm border border-gold/30 p-6 md:p-8 rounded-[2rem] shadow-2xl max-w-3xl mx-auto transform transition duration-500 hover:scale-105 hover:bg-black/50">
                 <p class="font-arabic text-3xl md:text-4xl text-gold mb-4" dir="rtl">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</p>
                 <p class="text-gray-200 italic text-base md:text-lg mb-3 leading-relaxed">"Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya."</p>
@@ -113,7 +113,7 @@
             <p class="text-lg md:text-xl mb-10 font-light opacity-90 max-w-2xl mx-auto leading-relaxed drop-shadow-md">Program Beasiswa Tahfidz Al-Qur'an & Ilmu Syar'i (Setara SMA).</p>
             
             <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#brosur" class="bg-gold hover-bg-gold text-black font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 shadow-[0_10px_20px_rgba(212,175,55,0.3)] inline-block text-lg">Informasi Pendaftaran</a>
+                <a href="#pendaftaran" class="bg-gold hover-bg-gold text-black font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 shadow-[0_10px_20px_rgba(212,175,55,0.3)] inline-block text-lg">Daftar Sekarang</a>
                 <a href="#galeri" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 inline-block text-lg"><i class="fas fa-play-circle mr-2"></i>Lihat Galeri</a>
             </div>
         </div>
@@ -141,7 +141,7 @@
     </section>
 
     <!-- Brosur Pendaftaran -->
-    <section id="brosur" class="py-24 px-4 bg-gray-50 mt-10">
+    <section id="brosur" class="py-24 px-4 bg-gray-50 mt-10 border-b border-gray-100">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-12">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-green-800 mb-4">Informasi PPDB <span class="text-yellow-600">2027/2028</span></h2>
@@ -195,17 +195,67 @@
                                 <li>Tidak Memiliki Penyakit Menular</li>
                             </ul>
                         </div>
-                        <div class="flex flex-col sm:flex-row gap-4 mt-6">
-                            <a href="https://wa.me/6285649265017" target="_blank" class="w-full text-center bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-6 rounded-xl shadow-lg transition transform hover:-translate-y-1"><i class="fab fa-whatsapp text-xl mr-2"></i> Daftar Via WhatsApp</a>
-                        </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Galeri Dokumentasi Santri -->
-    <section id="galeri" class="py-20 px-4 bg-white border-t border-gray-100">
+    <!-- Formulir Pendaftaran Online -->
+    <section id="pendaftaran" class="py-24 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl">
+            <div class="text-center mb-12">
+                <p class="text-sm font-bold text-yellow-600 tracking-widest uppercase mb-3">Daftar Sekarang</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-800 mb-4">Formulir Pendaftaran Online</h2>
+                <p class="text-gray-600 text-lg">Isi formulir di bawah ini, data akan otomatis terkirim rapi ke WhatsApp Admin.</p>
+            </div>
+            
+            <div class="bg-white rounded-[2rem] shadow-2xl p-8 md:p-12 border border-gray-100 relative overflow-hidden">
+                <div class="absolute top-0 right-0 w-40 h-40 bg-green-50 rounded-bl-full -z-10"></div>
+                <div class="absolute bottom-0 left-0 w-32 h-32 bg-yellow-50 rounded-tr-full -z-10"></div>
+                
+                <form id="waForm" onsubmit="kirimWhatsApp(event)" class="space-y-6 relative z-10">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-green-800 font-bold mb-2">Nama Lengkap Santri</label>
+                            <input type="text" id="wa_nama" required class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Masukkan nama lengkap...">
+                        </div>
+                        <div>
+                            <label class="block text-green-800 font-bold mb-2">Tempat, Tanggal Lahir</label>
+                            <input type="text" id="wa_ttl" required class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Cth: Sidoarjo, 17 Agustus 2010">
+                        </div>
+                        <div>
+                            <label class="block text-green-800 font-bold mb-2">Pendidikan Terakhir</label>
+                            <select id="wa_pendidikan" required class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white cursor-pointer">
+                                <option value="">-- Pilih Pendidikan --</option>
+                                <option value="SD / Sederajat">Lulus SD / Sederajat</option>
+                                <option value="SMP / Sederajat">Lulus SMP / Sederajat</option>
+                                <option value="Lainnya">Lainnya</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-green-800 font-bold mb-2">Nama Orang Tua / Wali</label>
+                            <input type="text" id="wa_ortu" required class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Masukkan nama ayah/ibu...">
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-green-800 font-bold mb-2">Alamat Domisili Lengkap</label>
+                        <textarea id="wa_alamat" required rows="3" class="w-full px-5 py-4 rounded-xl border border-gray-200 focus:border-green-600 focus:ring focus:ring-green-100 transition outline-none bg-gray-50 focus:bg-white" placeholder="Masukkan alamat lengkap RT/RW, Desa, Kecamatan, Kota..."></textarea>
+                    </div>
+                    
+                    <div class="pt-6">
+                        <button type="submit" class="w-full bg-gradient-to-r from-green-500 to-green-600 hover:from-green-600 hover:to-green-700 text-white font-extrabold text-xl py-4 rounded-xl shadow-[0_10px_20px_rgba(37,211,102,0.3)] transition transform hover:-translate-y-1 flex justify-center items-center gap-3">
+                            <i class="fab fa-whatsapp text-3xl"></i> Kirim Data Pendaftaran
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galeri Dokumentasi Santri (Total 10 Foto) -->
+    <section id="galeri" class="py-20 px-4 bg-gray-50 border-t border-gray-100">
         <div class="container mx-auto max-w-6xl">
             <div class="text-center mb-12">
                 <p class="text-sm font-bold text-yellow-600 tracking-widest uppercase mb-3">Dokumentasi</p>
@@ -217,6 +267,7 @@
                 <button class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-semibold transition-all" data-filter="akademik">Akademik</button>
                 <button class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-semibold transition-all" data-filter="quran">Hafalan</button>
                 <button class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-semibold transition-all" data-filter="sosial">Sosial</button>
+                <button class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-semibold transition-all" data-filter="prestasi">Rapor & Pencapaian</button>
             </div>
 
             <!-- Area Grid Foto -->
@@ -278,12 +329,36 @@
                     </div>
                 </div>
 
+                <!-- 9. Foto Rapor & Pencapaian (BARU) -->
+                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="prestasi" onclick="openLightbox('galeri9.jpeg')">
+                    <img src="galeri9.jpeg" onerror="this.style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 1" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                    </div>
+                </div>
+
+                <!-- 10. Foto Rapor & Pencapaian (BARU) -->
+                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="prestasi" onclick="openLightbox('galeri10.jpeg')">
+                    <img src="galeri10.jpeg" onerror="this.style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 2" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                    </div>
+                </div>
+
+                <!-- 11. Foto Rapor & Pencapaian (BARU) -->
+                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="prestasi" onclick="openLightbox('galeri11.jpeg')">
+                    <img src="galeri11.jpeg" onerror="this.style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 3" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
+                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
 
     <!-- 3. Bagian Tanya Jawab (FAQ) -->
-    <section id="faq" class="py-20 px-4 bg-gray-50 border-t border-gray-100">
+    <section id="faq" class="py-20 px-4 bg-white border-t border-gray-100">
         <div class="container mx-auto max-w-4xl">
             <div class="text-center mb-12">
                 <p class="text-sm font-bold text-yellow-600 tracking-widest uppercase mb-3">Tanya Jawab</p>
@@ -380,7 +455,6 @@
         <div class="container mx-auto max-w-4xl text-center">
             <h2 class="text-3xl font-bold text-gray-800 mb-10">Hubungi & Kunjungi Kami</h2>
             
-            <!-- Tautan Pencarian Permanen Google Maps -->
             <a href="https://www.google.com/maps/search/?api=1&query=Jl.+kav.+Griya+Sejahtera+bloc+C+61,+Keboanomas,+Gedangan,+Sidoarjo" target="_blank" class="block mb-12 text-gray-700 bg-gray-50 hover:bg-gray-100 p-10 rounded-[2rem] shadow-inner border border-gray-200 max-w-2xl mx-auto transition transform hover:-translate-y-2 cursor-pointer group">
                 <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-red-200 transition">
                     <i class="fas fa-map-marker-alt text-red-500 text-3xl animate-bounce"></i>
@@ -510,6 +584,22 @@
         
         if(counters.length > 0) {
             observer.observe(counters[0].parentElement.parentElement);
+        }
+
+        // Kirim Data Formulir ke WhatsApp
+        function kirimWhatsApp(event) {
+            event.preventDefault();
+            
+            const nama = document.getElementById('wa_nama').value;
+            const ttl = document.getElementById('wa_ttl').value;
+            const pendidikan = document.getElementById('wa_pendidikan').value;
+            const ortu = document.getElementById('wa_ortu').value;
+            const alamat = document.getElementById('wa_alamat').value;
+            
+            const pesan = `Assalamu'alaikum Warahmatullahi Wabarakatuh,\n\nUstadz, saya bermaksud untuk mendaftarkan ananda di Rumah Qur'an Permata Ilmu. Berikut adalah data diri santri:\n\n*Nama Lengkap:* ${nama}\n*Tempat, Tgl Lahir:* ${ttl}\n*Pendidikan Terakhir:* ${pendidikan}\n*Nama Ortu/Wali:* ${ortu}\n*Alamat Lengkap:* ${alamat}\n\nMohon arahan dan informasi selanjutnya mengenai pendaftaran ini. Jazakumullah khairan.`;
+            
+            const urlWhatsApp = `https://wa.me/6285649265017?text=${encodeURIComponent(pesan)}`;
+            window.open(urlWhatsApp, '_blank');
         }
     </script>
 </body>
