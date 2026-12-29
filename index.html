@@ -86,7 +86,6 @@
             transform: translateY(0);
         }
 
-        /* Animasi Filter Galeri */
         .gallery-item {
             transition: transform 0.4s ease, opacity 0.4s ease, box-shadow 0.4s ease;
         }
@@ -151,8 +150,8 @@
                 <a href="#brosur" class="mobile-link py-3.5 hover:text-gold transition font-medium">Informasi PPDB</a>
                 <a href="#galeri" class="mobile-link py-3.5 hover:text-gold transition font-medium">Galeri Santri</a>
                 <a href="#faq" class="mobile-link py-3.5 hover:text-gold transition font-medium">Tanya Jawab (FAQ)</a>
-                <a href="#kegiatan" class="mobile-link py-3.5 hover:text-gold transition font-medium">Berita & Informasi</a>
-                <a href="#kontak" class="mobile-link py-3.5 hover:text-gold transition font-medium">Kontak & Lokasi</a>
+                <a href="#kegiatan" class="mobile-link py-3.5 hover:text-gold transition font-medium">Berita &amp; Informasi</a>
+                <a href="#kontak" class="mobile-link py-3.5 hover:text-gold transition font-medium">Kontak &amp; Lokasi</a>
             </div>
             <a href="https://script.google.com/macros/s/AKfycbwEVuVBUn9ozNraroMTx6cKP9L6uRNzw5CsIr-hfvjqjaoxuWHxgt8CXDmCBaxpVXVU7w/exec" target="_blank" class="mt-4 flex items-center justify-center gap-2 bg-gradient-to-r from-gold to-goldLight text-emeraldDeep font-bold rounded-xl py-3.5 shadow-lg">
                 <i class="fas fa-user-lock"></i> Buka Portal Orang Tua
@@ -348,106 +347,77 @@
         </div>
     </section>
 
-    <!-- 4. Galeri Dokumentasi Santri (Tata Letak Editorial Simetris 10 Foto) -->
+    <!-- 4. Galeri Dokumentasi Santri (Total 11 Foto: Akademik 5, Sosial 2, Ekskul 1, Rapor & Pencapaian 3) -->
     <section id="galeri" class="py-24 px-4 bg-white border-t border-gold/15">
         <div class="container mx-auto max-w-6xl reveal">
             <div class="text-center max-w-2xl mx-auto mb-12">
                 <span class="text-xs font-bold text-goldDark tracking-[0.25em] uppercase">Dokumentasi Kegiatan</span>
                 <h2 class="font-serif text-3xl md:text-4xl font-bold text-emeraldDeep mt-2 mb-3">Galeri Santri Permata Ilmu</h2>
-                <p class="text-gray-500 text-sm md:text-base">Potret keseharian santri dalam menghafal Al-Qur'an, belajar di kelas, kegiatan sosial, serta momen pembagian rapor &amp; pencapaian.</p>
+                <p class="text-gray-500 text-sm md:text-base">Potret keseharian santri dalam kegiatan akademik, aktivitas sosial, ekstrakurikuler, serta momen pembagian rapor &amp; pencapaian.</p>
             </div>
             
             <!-- Tombol Filter dengan Jumlah Foto -->
             <div class="flex flex-wrap justify-center gap-2.5 mb-12">
                 <button class="filter-btn active bg-emeraldDeep text-goldLight border border-emeraldDeep px-5 py-2.5 rounded-full text-sm font-semibold shadow-md transition-all" data-filter="semua">
-                    Semua <span class="ml-1 opacity-80 text-xs">(10)</span>
-                </button>
-                <button class="filter-btn bg-ivory text-gray-600 hover:bg-ivoryWarm border border-gold/20 px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="quran">
-                    Hafalan <span class="ml-1 opacity-70 text-xs">(2)</span>
+                    Semua <span class="ml-1 opacity-80 text-xs">(11)</span>
                 </button>
                 <button class="filter-btn bg-ivory text-gray-600 hover:bg-ivoryWarm border border-gold/20 px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="akademik">
-                    Akademik <span class="ml-1 opacity-70 text-xs">(3)</span>
+                    Akademik <span class="ml-1 opacity-70 text-xs">(5)</span>
                 </button>
                 <button class="filter-btn bg-ivory text-gray-600 hover:bg-ivoryWarm border border-gold/20 px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="sosial">
                     Sosial <span class="ml-1 opacity-70 text-xs">(2)</span>
+                </button>
+                <button class="filter-btn bg-ivory text-gray-600 hover:bg-ivoryWarm border border-gold/20 px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="ekskul">
+                    Ekstrakurikuler <span class="ml-1 opacity-70 text-xs">(1)</span>
                 </button>
                 <button class="filter-btn bg-ivory text-gray-600 hover:bg-ivoryWarm border border-gold/20 px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="prestasi">
                     Rapor &amp; Pencapaian <span class="ml-1 opacity-70 text-xs">(3)</span>
                 </button>
             </div>
 
-            <!-- Grid Editorial 6 Kolom: 2 (Hafalan) + 3 (Akademik) + 2 (Sosial) + 3 (Rapor & Pencapaian) = Simetris di Semua Filter -->
+            <!-- Grid Editorial 6 Kolom: Simetris di Mobile, Tablet, maupun Desktop pada Semua Tab -->
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-6 gap-5 md:gap-6" id="gallery-container">
                 
-                <!-- BARIS 1: HAFALAN (2 Kartu Lebar) -->
-                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="quran" data-src="galeri7.jpeg" data-title="Halaqah & Hafalan Al-Qur'an" data-badge="Hafalan" onclick="openGalleryLightbox(this)">
-                    <img src="galeri7.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Halaqah & Hafalan Al-Qur'an" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
-                    <div class="absolute top-4 left-4">
-                        <span class="bg-gold/90 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Hafalan</span>
-                    </div>
-                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
-                        <div>
-                            <h4 class="font-serif font-bold text-lg leading-snug">Halaqah &amp; Tahfidz Al-Qur'an</h4>
-                            <p class="text-xs text-emerald-100/80 mt-0.5">Pembinaan setoran dan muraja'ah harian</p>
-                        </div>
-                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition">
-                            <i class="fas fa-expand-alt text-sm"></i>
-                        </span>
-                    </div>
-                </div>
-
-                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="quran" data-src="galeri8.jpeg" data-title="Setoran Hafalan Santri" data-badge="Hafalan" onclick="openGalleryLightbox(this)">
-                    <img src="galeri8.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Setoran Hafalan Santri" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
-                    <div class="absolute top-4 left-4">
-                        <span class="bg-gold/90 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Hafalan</span>
-                    </div>
-                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
-                        <div>
-                            <h4 class="font-serif font-bold text-lg leading-snug">Program Tahfidz Intensif</h4>
-                            <p class="text-xs text-emerald-100/80 mt-0.5">Bimbingan tajwid dan kelancaran bacaan</p>
-                        </div>
-                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition">
-                            <i class="fas fa-expand-alt text-sm"></i>
-                        </span>
-                    </div>
-                </div>
-
-                <!-- BARIS 2: AKADEMIK (3 Kartu Seimbang) -->
-                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="akademik" data-src="galeri1.jpeg" data-title="Kegiatan Belajar & Kajian Ilmu" data-badge="Akademik" onclick="openGalleryLightbox(this)">
+                <!-- BARIS 1 & 2: AKADEMIK (5 Foto: 2 Lebar + 3 Sejajar) -->
+                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="akademik" data-src="galeri1.jpeg" data-title="Kajian Ilmu Syar'i & Tahfidz" data-badge="Akademik" onclick="openGalleryLightbox(this)">
                     <img src="galeri1.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Akademik 1" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
                     <div class="absolute top-4 left-4">
-                        <span class="bg-emeraldDeep/80 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Akademik</span>
+                        <span class="bg-emeraldDeep/85 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Akademik</span>
                     </div>
                     <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
-                        <h4 class="font-serif font-bold text-base leading-snug">Kajian Ilmu Syar'i</h4>
-                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
-                            <i class="fas fa-expand-alt text-xs"></i>
+                        <div>
+                            <h4 class="font-serif font-bold text-lg leading-snug">Kajian Ilmu Syar'i &amp; Tahfidz</h4>
+                            <p class="text-xs text-emerald-100/80 mt-0.5">Pembinaan ilmu agama dan Al-Qur'an harian</p>
+                        </div>
+                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-sm"></i>
                         </span>
                     </div>
                 </div>
 
-                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="akademik" data-src="galeri2.jpeg" data-title="Pembelajaran Kelas Diniyah" data-badge="Akademik" onclick="openGalleryLightbox(this)">
+                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="akademik" data-src="galeri2.jpeg" data-title="Pembelajaran Kelas Diniyah" data-badge="Akademik" onclick="openGalleryLightbox(this)">
                     <img src="galeri2.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Akademik 2" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
-                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
                     <div class="absolute top-4 left-4">
-                        <span class="bg-emeraldDeep/80 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Akademik</span>
+                        <span class="bg-emeraldDeep/85 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Akademik</span>
                     </div>
                     <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
-                        <h4 class="font-serif font-bold text-base leading-snug">Pembelajaran Kelas</h4>
-                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
-                            <i class="fas fa-expand-alt text-xs"></i>
+                        <div>
+                            <h4 class="font-serif font-bold text-lg leading-snug">Pembelajaran Kelas Diniyah</h4>
+                            <p class="text-xs text-emerald-100/80 mt-0.5">Suasana belajar terarah bersama asatidz</p>
+                        </div>
+                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-sm"></i>
                         </span>
                     </div>
                 </div>
 
-                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="akademik" data-src="galeri3.jpeg" data-title="Diskusi & Pendalaman Materi" data-badge="Akademik" onclick="openGalleryLightbox(this)">
+                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="akademik" data-src="galeri3.jpeg" data-title="Pendalaman Materi & Kitab" data-badge="Akademik" onclick="openGalleryLightbox(this)">
                     <img src="galeri3.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Akademik 3" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
                     <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
                     <div class="absolute top-4 left-4">
-                        <span class="bg-emeraldDeep/80 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Akademik</span>
+                        <span class="bg-emeraldDeep/85 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Akademik</span>
                     </div>
                     <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
                         <h4 class="font-serif font-bold text-base leading-snug">Pendalaman Materi</h4>
@@ -457,42 +427,88 @@
                     </div>
                 </div>
 
-                <!-- BARIS 3: SOSIAL (2 Kartu Lebar) -->
-                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="sosial" data-src="galeri4.jpeg" data-title="Kebersamaan & Kegiatan Sosial Santri" data-badge="Sosial" onclick="openGalleryLightbox(this)">
-                    <img src="galeri4.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Sosial 1" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="akademik" data-src="galeri4.jpeg" data-title="Belajar Bersama & Diskusi Kelas" data-badge="Akademik" onclick="openGalleryLightbox(this)">
+                    <img src="galeri4.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Akademik 4" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-emeraldDeep/85 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Akademik</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <h4 class="font-serif font-bold text-base leading-snug">Diskusi &amp; Belajar Aktif</h4>
+                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-xs"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="gallery-item sm:col-span-2 md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="akademik" data-src="galeri5.jpeg" data-title="Kegiatan Akademik & Bimbingan Santri" data-badge="Akademik" onclick="openGalleryLightbox(this)">
+                    <img src="galeri5.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Akademik 5" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-emeraldDeep/85 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Akademik</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <h4 class="font-serif font-bold text-base leading-snug">Bimbingan Akademik</h4>
+                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-xs"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- BARIS 3: SOSIAL (2 Foto Lebar: galeri7 & galeri8) -->
+                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="sosial" data-src="galeri7.jpeg" data-title="Ukhuwah & Kegiatan Sosial Santri" data-badge="Sosial" onclick="openGalleryLightbox(this)">
+                    <img src="galeri7.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Sosial 1" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
                     <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
                     <div class="absolute top-4 left-4">
-                        <span class="bg-white/90 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Sosial</span>
+                        <span class="bg-white/95 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Sosial</span>
                     </div>
                     <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
                         <div>
                             <h4 class="font-serif font-bold text-lg leading-snug">Ukhuwah &amp; Kegiatan Sosial</h4>
                             <p class="text-xs text-emerald-100/80 mt-0.5">Membangun kepedulian dan kebersamaan santri</p>
                         </div>
-                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition">
+                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
                             <i class="fas fa-expand-alt text-sm"></i>
                         </span>
                     </div>
                 </div>
 
-                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="sosial" data-src="galeri5.jpeg" data-title="Aktivitas Luar Kelas & Karakter" data-badge="Sosial" onclick="openGalleryLightbox(this)">
-                    <img src="galeri5.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Sosial 2" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="sosial" data-src="galeri8.jpeg" data-title="Kebersamaan & Pengabdian Sosial" data-badge="Sosial" onclick="openGalleryLightbox(this)">
+                    <img src="galeri8.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Sosial 2" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
                     <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
                     <div class="absolute top-4 left-4">
-                        <span class="bg-white/90 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Sosial</span>
+                        <span class="bg-white/95 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Sosial</span>
                     </div>
                     <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
                         <div>
-                            <h4 class="font-serif font-bold text-lg leading-snug">Pembinaan Karakter &amp; Kebersamaan</h4>
-                            <p class="text-xs text-emerald-100/80 mt-0.5">Melatih kemandirian serta kerja sama tim</p>
+                            <h4 class="font-serif font-bold text-lg leading-snug">Kepedulian &amp; Kebersamaan</h4>
+                            <p class="text-xs text-emerald-100/80 mt-0.5">Melatih empati serta jiwa bermasyarakat</p>
                         </div>
-                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition">
+                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
                             <i class="fas fa-expand-alt text-sm"></i>
                         </span>
                     </div>
                 </div>
 
-                <!-- BARIS 4: RAPOR & PENCAPAIAN (3 Kartu Seimbang) -->
+                <!-- BARIS 4: EKSTRAKURIKULER (1 Foto Sorotan Penuh: galeri6) -->
+                <div class="gallery-item sm:col-span-2 md:col-span-6 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-96" data-category="ekskul" data-src="galeri6.jpeg" data-title="Kegiatan Ekstrakurikuler Santri" data-badge="Ekstrakurikuler" onclick="openGalleryLightbox(this)">
+                    <img src="galeri6.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Ekstrakurikuler Santri" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/20 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-5 left-5">
+                        <span class="bg-emerald-500/95 backdrop-blur-sm text-white text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full shadow">Ekstrakurikuler</span>
+                    </div>
+                    <div class="absolute bottom-5 left-6 right-6 flex items-end justify-between text-white">
+                        <div>
+                            <h4 class="font-serif font-bold text-xl md:text-2xl leading-snug">Kegiatan Ekstrakurikuler &amp; Minat Bakat</h4>
+                            <p class="text-xs md:text-sm text-emerald-100/85 mt-1">Menjaga kebugaran jasmani, sportivitas, dan keterampilan santri di luar kelas</p>
+                        </div>
+                        <span class="w-10 h-10 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-sm"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- BARIS 5: RAPOR & PENCAPAIAN (3 Foto Sejajar: galeri9, galeri10, galeri11) -->
                 <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="prestasi" data-src="galeri9.jpeg" data-title="Pembagian Rapor & Evaluasi Santri" data-badge="Rapor & Pencapaian" onclick="openGalleryLightbox(this)">
                     <img src="galeri9.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 1" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
                     <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
@@ -521,7 +537,7 @@
                     </div>
                 </div>
 
-                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="prestasi" data-src="galeri11.jpeg" data-title="Momen Kebanggaan Santri RQ" data-badge="Rapor & Pencapaian" onclick="openGalleryLightbox(this)">
+                <div class="gallery-item sm:col-span-2 md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="prestasi" data-src="galeri11.jpeg" data-title="Momen Kebanggaan Santri RQ" data-badge="Rapor & Pencapaian" onclick="openGalleryLightbox(this)">
                     <img src="galeri11.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 3" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
                     <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
                     <div class="absolute top-4 left-4">
@@ -708,19 +724,16 @@
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <!-- Modal Lightbox Interaktif (Dengan Panah Geser & Keterangan) -->
+    <!-- Modal Lightbox Interaktif -->
     <div id="lightbox-modal" class="fixed inset-0 bg-black/95 z-[100] hidden items-center justify-center p-4 md:p-8 opacity-0 transition-opacity duration-300 backdrop-blur-lg">
-        <!-- Tombol Tutup -->
         <button onclick="closeLightbox()" aria-label="Tutup" class="absolute top-4 right-4 md:top-6 md:right-6 bg-white/10 hover:bg-red-600 text-white w-11 h-11 md:w-12 md:h-12 rounded-full flex items-center justify-center text-xl transition z-[120]">
             <i class="fas fa-times"></i>
         </button>
 
-        <!-- Panah Sebelumnya -->
-        <button id="lb-prev" onclick="changeLightbox(-1)" aria-label="Foto Sebelumnya" class="absolute left-3 md:left-8 bg-white/10 hover:bg-gold hover:text-emeraldDeep text-white w-11 h-11 md:w-13 md:h-13 rounded-full flex items-center justify-center text-lg transition z-[120]">
+        <button id="lb-prev" onclick="changeLightbox(-1)" aria-label="Foto Sebelumnya" class="absolute left-3 md:left-8 bg-white/10 hover:bg-gold hover:text-emeraldDeep text-white w-11 h-11 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg transition z-[120]">
             <i class="fas fa-chevron-left"></i>
         </button>
 
-        <!-- Konten Gambar & Keterangan -->
         <div class="relative w-full max-w-5xl flex flex-col items-center justify-center max-h-[88vh]">
             <img id="lightbox-img" src="" alt="Pratinjau Foto" class="max-w-full max-h-[75vh] object-contain rounded-2xl shadow-2xl transform scale-95 transition-transform duration-300">
             <div class="mt-4 text-center px-4">
@@ -730,8 +743,7 @@
             </div>
         </div>
 
-        <!-- Panah Berikutnya -->
-        <button id="lb-next" onclick="changeLightbox(1)" aria-label="Foto Berikutnya" class="absolute right-3 md:right-8 bg-white/10 hover:bg-gold hover:text-emeraldDeep text-white w-11 h-11 md:w-13 md:h-13 rounded-full flex items-center justify-center text-lg transition z-[120]">
+        <button id="lb-next" onclick="changeLightbox(1)" aria-label="Foto Berikutnya" class="absolute right-3 md:right-8 bg-white/10 hover:bg-gold hover:text-emeraldDeep text-white w-11 h-11 md:w-12 md:h-12 rounded-full flex items-center justify-center text-lg transition z-[120]">
             <i class="fas fa-chevron-right"></i>
         </button>
     </div>
@@ -767,7 +779,7 @@
             });
         });
 
-        // Lightbox Interaktif (Mendukung Galeri & Brosur)
+        // Lightbox Interaktif (Galeri & Brosur)
         const lightbox = document.getElementById('lightbox-modal');
         const lightboxImg = document.getElementById('lightbox-img');
         const lightboxBadge = document.getElementById('lightbox-badge');
