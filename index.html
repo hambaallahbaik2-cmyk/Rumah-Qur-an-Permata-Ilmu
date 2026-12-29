@@ -4,88 +4,165 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rumah Qur'an Permata Ilmu - Kejar Paket C</title>
-    <meta name="description" content="Pendaftaran Kejar Paket C, Galeri, dan Portal Orang Tua Rumah Qur'an Permata Ilmu.">
+    <meta name="description" content="Program Beasiswa Tahfidz Al-Qur'an & Ilmu Syar'i (Setara SMA) Rumah Qur'an Permata Ilmu, Sidoarjo.">
     <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <!-- Font Khusus Arab -->
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Playfair Display, Plus Jakarta Sans & Amiri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        emeraldDeep: '#042f24',
+                        emeraldRich: '#064e3b',
+                        gold: '#d4af37',
+                        goldLight: '#ebd27f',
+                        goldDark: '#a68523',
+                        ivory: '#faf8f2',
+                        ivoryWarm: '#f3efe4',
+                    },
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        arabic: ['"Amiri"', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
     <style>
-        .text-gold { color: #d4af37; }
-        .bg-gold { background-color: #d4af37; }
-        .hover-bg-gold:hover { background-color: #b5952f; }
-        .glass-nav { background: rgba(0, 0, 0, 0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
-        .faq-content { transition: all 0.3s ease-in-out; }
-        .font-arabic { font-family: 'Amiri', serif; line-height: 1.8; }
-        
-        /* Animasi Angin (Golden Wind Dust) */
+        body {
+            background-color: #faf8f2;
+            color: #1f2937;
+        }
+
+        .glass-nav {
+            background: rgba(4, 35, 27, 0.88);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        /* Pola Geometris Islami Tipis */
+        .islamic-pattern {
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg stroke='%23d4af37' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M30 0L60 30L30 60L0 30z'/%3E%3Ccircle cx='30' cy='30' r='12'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Animasi Angin Lembut (Golden Wind Dust) */
         @keyframes windDrift {
-            0% { transform: translate(-10vw, 10vh) rotate(0deg); opacity: 0; }
-            20% { opacity: 0.8; }
-            80% { opacity: 0.8; }
-            100% { transform: translate(110vw, -15vh) rotate(360deg); opacity: 0; }
+            0% { transform: translate(-10vw, 12vh) scale(0.8); opacity: 0; }
+            15% { opacity: 0.75; }
+            85% { opacity: 0.65; }
+            100% { transform: translate(110vw, -18vh) scale(1.1); opacity: 0; }
         }
         .wind-particle {
             position: absolute;
-            background: #d4af37;
+            background: radial-gradient(circle, #f3dc8f 0%, #d4af37 60%, transparent 100%);
             border-radius: 50%;
-            box-shadow: 0 0 10px #d4af37, 0 0 20px #d4af37;
+            box-shadow: 0 0 12px rgba(212, 175, 55, 0.7);
             animation: windDrift linear infinite;
             z-index: 5;
             pointer-events: none;
         }
-        .wp-1 { top: 15%; animation-duration: 12s; animation-delay: 0s; width: 6px; height: 6px; opacity: 0.4; }
-        .wp-2 { top: 45%; animation-duration: 18s; animation-delay: 2s; width: 4px; height: 4px; opacity: 0.6; }
-        .wp-3 { top: 75%; animation-duration: 14s; animation-delay: 5s; width: 8px; height: 8px; opacity: 0.5; }
-        .wp-4 { top: 25%; animation-duration: 16s; animation-delay: 1s; width: 5px; height: 5px; opacity: 0.7; }
-        .wp-5 { top: 60%; animation-duration: 20s; animation-delay: 4s; width: 7px; height: 7px; opacity: 0.3; }
-        .wp-6 { top: 85%; animation-duration: 13s; animation-delay: 3s; width: 4px; height: 4px; opacity: 0.6; }
+        .wp-1 { top: 14%; animation-duration: 15s; animation-delay: 0s; width: 6px; height: 6px; }
+        .wp-2 { top: 38%; animation-duration: 21s; animation-delay: 3s; width: 4px; height: 4px; }
+        .wp-3 { top: 68%; animation-duration: 17s; animation-delay: 6s; width: 7px; height: 7px; }
+        .wp-4 { top: 24%; animation-duration: 19s; animation-delay: 1.5s; width: 5px; height: 5px; }
+        .wp-5 { top: 56%; animation-duration: 23s; animation-delay: 4.5s; width: 6px; height: 6px; }
+        .wp-6 { top: 82%; animation-duration: 16s; animation-delay: 2.5s; width: 4px; height: 4px; }
+
+        /* Animasi Muncul Halus saat Scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Animasi Filter Galeri */
+        .gallery-item {
+            transition: transform 0.4s ease, opacity 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        /* Garis Bawah Menu Navigasi */
+        .nav-link {
+            position: relative;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -4px;
+            left: 0;
+            background-color: #d4af37;
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
     </style>
 </head>
-<body class="bg-gray-50 text-gray-800 font-sans antialiased relative">
+<body class="font-sans antialiased text-gray-800 selection:bg-gold/30 selection:text-emeraldDeep">
 
     <!-- Navigasi Elegan -->
-    <nav class="glass-nav shadow-lg p-4 sticky top-0 z-40 border-b border-gray-800">
-        <div class="container mx-auto flex justify-between items-center">
-            <div class="flex items-center space-x-4">
-                <img src="logo.jpeg" alt="Logo Rumah Qur'an Permata Ilmu" class="h-12 w-12 object-cover rounded-full border-2 border-yellow-600 shadow-md">
-                <div>
-                    <h1 class="text-gold text-xl font-bold tracking-wide">Rumah Qur'an</h1>
-                    <p class="text-gray-300 text-xs tracking-[0.2em] font-medium">PERMATA ILMU</p>
+    <nav class="glass-nav sticky top-0 z-40 border-b border-gold/20 shadow-lg">
+        <div class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <a href="#beranda" class="flex items-center gap-3.5 group">
+                <div class="relative">
+                    <img src="logo.jpeg" alt="Logo Rumah Qur'an Permata Ilmu" class="h-12 w-12 object-cover rounded-full border-2 border-gold shadow-md transition-transform duration-300 group-hover:scale-105">
+                    <span class="absolute -inset-1 rounded-full border border-gold/30 pointer-events-none"></span>
                 </div>
-            </div>
+                <div>
+                    <h1 class="font-serif text-gold text-xl font-bold tracking-wide leading-tight">Rumah Qur'an</h1>
+                    <p class="text-emerald-100/80 text-[10px] tracking-[0.28em] font-semibold uppercase mt-0.5">Permata Ilmu</p>
+                </div>
+            </a>
             
-            <div class="hidden md:flex items-center space-x-7 text-white font-medium text-sm">
-                <a href="#beranda" class="hover:text-gold transition duration-300">Beranda</a>
-                <a href="#kegiatan" class="hover:text-gold transition duration-300">Berita</a>
-                <a href="#galeri" class="hover:text-gold transition duration-300">Galeri</a>
-                <a href="#brosur" class="hover:text-gold transition duration-300">Brosur PPDB</a>
-                <a href="#faq" class="hover:text-gold transition duration-300">FAQ</a>
+            <div class="hidden md:flex items-center gap-8 text-emerald-50/90 font-medium text-sm">
+                <a href="#beranda" class="nav-link hover:text-gold transition">Beranda</a>
+                <a href="#brosur" class="nav-link hover:text-gold transition">PPDB</a>
+                <a href="#galeri" class="nav-link hover:text-gold transition">Galeri</a>
+                <a href="#faq" class="nav-link hover:text-gold transition">FAQ</a>
+                <a href="#kegiatan" class="nav-link hover:text-gold transition">Berita</a>
+                <a href="#kontak" class="nav-link hover:text-gold transition">Kontak</a>
                 
-                <a href="https://script.google.com/macros/s/AKfycbwEVuVBUn9ozNraroMTx6cKP9L6uRNzw5CsIr-hfvjqjaoxuWHxgt8CXDmCBaxpVXVU7w/exec" target="_blank" class="bg-gradient-to-r from-yellow-500 to-yellow-600 hover:from-yellow-400 hover:to-yellow-500 text-black px-6 py-2.5 rounded-full font-bold transition-all shadow-[0_0_15px_rgba(212,175,55,0.4)] transform hover:-translate-y-0.5 flex items-center gap-2">
+                <a href="https://script.google.com/macros/s/AKfycbwEVuVBUn9ozNraroMTx6cKP9L6uRNzw5CsIr-hfvjqjaoxuWHxgt8CXDmCBaxpVXVU7w/exec" target="_blank" class="bg-gradient-to-r from-gold via-goldLight to-gold hover:brightness-105 text-emeraldDeep px-5 py-2.5 rounded-full font-bold text-xs tracking-wide uppercase transition-all shadow-[0_4px_20px_rgba(212,175,55,0.35)] hover:-translate-y-0.5 flex items-center gap-2">
                     <i class="fas fa-user-lock"></i> Portal Orang Tua
                 </a>
             </div>
 
-            <button id="mobile-btn" class="md:hidden text-gold text-2xl focus:outline-none">
+            <button id="mobile-btn" aria-label="Buka Menu" class="md:hidden text-gold text-2xl p-2 rounded-lg hover:bg-white/10 transition focus:outline-none">
                 <i class="fas fa-bars"></i>
             </button>
         </div>
 
-        <div id="mobile-menu" class="hidden md:hidden bg-gray-900 text-white px-6 pt-4 pb-6 mt-4 rounded-2xl shadow-2xl border border-gray-700 absolute left-4 right-4 z-50">
-            <a href="#beranda" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Beranda</a>
-            <a href="#kegiatan" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Berita</a>
-            <a href="#galeri" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Galeri Santri</a>
-            <a href="#brosur" class="block hover:text-gold transition mobile-link py-3 border-b border-gray-800">Brosur PPDB</a>
-            <a href="#faq" class="block hover:text-gold transition mobile-link py-3 mb-4">Tanya Jawab (FAQ)</a>
-            <a href="https://script.google.com/macros/s/AKfycbwEVuVBUn9ozNraroMTx6cKP9L6uRNzw5CsIr-hfvjqjaoxuWHxgt8CXDmCBaxpVXVU7w/exec" target="_blank" class="block bg-gradient-to-r from-yellow-500 to-yellow-600 text-black text-center font-bold rounded-xl py-3.5 transition shadow-lg">
-                <i class="fas fa-user-lock mr-2"></i> Buka Portal Orang Tua
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden bg-emeraldDeep/95 backdrop-blur-xl text-white px-6 pt-3 pb-6 border-t border-gold/20 shadow-2xl">
+            <div class="flex flex-col divide-y divide-white/10">
+                <a href="#beranda" class="mobile-link py-3.5 hover:text-gold transition font-medium">Beranda</a>
+                <a href="#brosur" class="mobile-link py-3.5 hover:text-gold transition font-medium">Informasi PPDB</a>
+                <a href="#galeri" class="mobile-link py-3.5 hover:text-gold transition font-medium">Galeri Santri</a>
+                <a href="#faq" class="mobile-link py-3.5 hover:text-gold transition font-medium">Tanya Jawab (FAQ)</a>
+                <a href="#kegiatan" class="mobile-link py-3.5 hover:text-gold transition font-medium">Berita & Informasi</a>
+                <a href="#kontak" class="mobile-link py-3.5 hover:text-gold transition font-medium">Kontak & Lokasi</a>
+            </div>
+            <a href="https://script.google.com/macros/s/AKfycbwEVuVBUn9ozNraroMTx6cKP9L6uRNzw5CsIr-hfvjqjaoxuWHxgt8CXDmCBaxpVXVU7w/exec" target="_blank" class="mt-4 flex items-center justify-center gap-2 bg-gradient-to-r from-gold to-goldLight text-emeraldDeep font-bold rounded-xl py-3.5 shadow-lg">
+                <i class="fas fa-user-lock"></i> Buka Portal Orang Tua
             </a>
         </div>
     </nav>
 
     <!-- 1. Hero Section -->
-    <section id="beranda" class="relative text-white py-24 md:py-32 px-4 text-center overflow-hidden bg-gray-900">
-        <!-- Efek Partikel Debu Emas (Angin) -->
+    <section id="beranda" class="relative text-white pt-20 pb-36 md:pt-28 md:pb-44 px-4 text-center overflow-hidden bg-emeraldDeep islamic-pattern">
+        <!-- Partikel Angin Emas -->
         <div class="wind-particle wp-1"></div>
         <div class="wind-particle wp-2"></div>
         <div class="wind-particle wp-3"></div>
@@ -93,213 +170,368 @@
         <div class="wind-particle wp-5"></div>
         <div class="wind-particle wp-6"></div>
 
+        <!-- Latar Belakang Foto -->
         <div class="absolute inset-0 z-0">
-            <img src="galeri1.jpeg" onerror="this.src='https://images.unsplash.com/photo-1584286595398-a59f21d313f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'" alt="Latar Belakang" class="w-full h-full object-cover opacity-50 transform scale-105">
-            <div class="absolute inset-0 bg-gradient-to-b from-green-900/80 via-black/60 to-black/90"></div>
+            <img src="galeri1.jpeg" onerror="this.src='https://images.unsplash.com/photo-1584286595398-a59f21d313f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'" alt="Kegiatan Rumah Qur'an Permata Ilmu" class="w-full h-full object-cover opacity-30 scale-105">
+            <div class="absolute inset-0 bg-gradient-to-b from-emeraldDeep/90 via-emeraldDeep/75 to-emeraldDeep"></div>
         </div>
         
         <div class="container mx-auto max-w-4xl relative z-10">
-            <span class="bg-green-800/80 backdrop-blur-sm text-yellow-400 text-sm font-bold tracking-widest px-5 py-2 rounded-full border border-yellow-600/50 mb-6 inline-block shadow-lg">PENERIMAAN SANTRI BARU 2027/2028</span>
-            
-            <h2 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 leading-tight mt-2 drop-shadow-xl">Mencetak Generasi Qurani,<br><span class="text-gold drop-shadow-md">Berilmu & Berkarakter</span></h2>
-            
-            <!-- Kotak Dalil Hadits -->
-            <div class="my-10 bg-black/40 backdrop-blur-sm border border-gold/30 p-6 md:p-8 rounded-[2rem] shadow-2xl max-w-3xl mx-auto transform transition duration-500 hover:scale-105 hover:bg-black/50">
-                <p class="font-arabic text-3xl md:text-4xl text-gold mb-4" dir="rtl">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</p>
-                <p class="text-gray-200 italic text-base md:text-lg mb-3 leading-relaxed">"Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya."</p>
-                <p class="text-xs text-gold font-bold tracking-widest uppercase">(HR. Bukhari no. 5027)</p>
+            <div class="inline-flex items-center gap-2.5 bg-white/10 backdrop-blur-md text-goldLight text-xs md:text-sm font-semibold tracking-[0.18em] uppercase px-5 py-2 rounded-full border border-gold/40 shadow-lg mb-8">
+                <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+                Penerimaan Santri Baru 2027/2028
             </div>
-
-            <p class="text-lg md:text-xl mb-10 font-light opacity-90 max-w-2xl mx-auto leading-relaxed drop-shadow-md">Program Beasiswa Tahfidz Al-Qur'an & Ilmu Syar'i (Setara SMA).</p>
             
-            <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                <a href="#brosur" class="bg-gold hover-bg-gold text-black font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 shadow-[0_10px_20px_rgba(212,175,55,0.3)] inline-block text-lg">Informasi Pendaftaran</a>
-                <a href="#galeri" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-bold py-4 px-10 rounded-full transition-all transform hover:scale-105 inline-block text-lg"><i class="fas fa-play-circle mr-2"></i>Lihat Galeri</a>
+            <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold mb-5 leading-[1.15] drop-shadow-lg">
+                Mencetak Generasi Qurani,<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold via-goldLight to-gold">Berilmu &amp; Berkarakter</span>
+            </h2>
+
+            <p class="text-base md:text-lg text-emerald-100/90 font-light max-w-2xl mx-auto leading-relaxed mb-10">
+                Program Beasiswa Tahfidz Al-Qur'an &amp; Ilmu Syar'i (Setara SMA).
+            </p>
+            
+            <!-- Kartu Dalil Hadits Elegan -->
+            <div class="my-8 bg-black/30 backdrop-blur-md border border-gold/30 p-7 md:p-9 rounded-3xl shadow-2xl max-w-3xl mx-auto relative overflow-hidden">
+                <div class="absolute top-0 left-1/2 -translate-x-1/2 w-28 h-1 bg-gradient-to-r from-transparent via-gold to-transparent"></div>
+                <p class="font-arabic text-3xl sm:text-4xl md:text-[2.6rem] text-goldLight mb-4 leading-loose" dir="rtl">خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ</p>
+                <p class="text-gray-100 italic text-sm sm:text-base md:text-lg mb-3 leading-relaxed font-light">
+                    "Sebaik-baik kalian adalah orang yang belajar Al-Qur'an dan mengajarkannya."
+                </p>
+                <div class="flex items-center justify-center gap-3 text-gold text-xs font-bold tracking-[0.2em] uppercase">
+                    <span class="w-8 h-px bg-gold/50"></span>
+                    <span>HR. Bukhari no. 5027</span>
+                    <span class="w-8 h-px bg-gold/50"></span>
+                </div>
+            </div>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mt-10">
+                <a href="#brosur" class="bg-gradient-to-r from-gold via-goldLight to-gold hover:brightness-105 text-emeraldDeep font-bold py-4 px-9 rounded-full transition-all duration-300 hover:-translate-y-0.5 shadow-[0_12px_30px_rgba(212,175,55,0.3)] inline-flex items-center justify-center gap-2 text-base">
+                    <i class="fas fa-book-open"></i> Informasi Pendaftaran
+                </a>
+                <a href="#galeri" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/25 text-white font-semibold py-4 px-9 rounded-full transition-all duration-300 hover:-translate-y-0.5 inline-flex items-center justify-center gap-2 text-base">
+                    <i class="fas fa-images text-gold"></i> Lihat Galeri Santri
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- 2. Kotak Statistik Berjalan -->
-    <section class="relative z-20 -mt-16 mx-4 md:mx-auto max-w-5xl">
-        <div class="bg-white rounded-3xl shadow-2xl p-8 md:p-10 border border-gray-100 grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-gray-200">
-            <div class="pt-4 md:pt-0">
-                <div class="w-16 h-16 mx-auto bg-green-100 rounded-full flex items-center justify-center mb-4"><i class="fas fa-chalkboard-teacher text-green-700 text-2xl"></i></div>
-                <h3 class="text-4xl font-black text-gray-800 mb-1 flex justify-center"><span class="stat-number" data-target="6">0</span></h3>
-                <p class="text-gray-500 font-medium">Asatidz & Pengajar Ahli</p>
+    <!-- 2. Statistik Singkat -->
+    <section class="relative z-20 -mt-20 px-4">
+        <div class="container mx-auto max-w-5xl bg-white rounded-3xl shadow-[0_20px_50px_rgba(4,47,36,0.1)] p-8 md:p-10 border border-gold/20 grid grid-cols-1 md:grid-cols-3 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-ivoryWarm">
+            <div class="pt-2 md:pt-0">
+                <div class="w-14 h-14 mx-auto bg-emeraldRich/10 text-emeraldRich rounded-2xl flex items-center justify-center mb-4">
+                    <i class="fas fa-chalkboard-teacher text-2xl"></i>
+                </div>
+                <h3 class="font-serif text-4xl font-bold text-emeraldDeep mb-1">
+                    <span class="stat-number" data-target="6">0</span>
+                </h3>
+                <p class="text-gray-500 text-sm font-medium">Asatidz &amp; Pengajar Ahli</p>
             </div>
-            <div class="pt-8 md:pt-0">
-                <div class="w-16 h-16 mx-auto bg-yellow-100 rounded-full flex items-center justify-center mb-4"><i class="fas fa-user-graduate text-yellow-600 text-2xl"></i></div>
-                <h3 class="text-4xl font-black text-gray-800 mb-1 flex justify-center"><span class="stat-number" data-target="18">0</span></h3>
-                <p class="text-gray-500 font-medium">Santri Binaan Aktif</p>
+            <div class="pt-7 md:pt-0">
+                <div class="w-14 h-14 mx-auto bg-gold/15 text-goldDark rounded-2xl flex items-center justify-center mb-4">
+                    <i class="fas fa-user-graduate text-2xl"></i>
+                </div>
+                <h3 class="font-serif text-4xl font-bold text-emeraldDeep mb-1">
+                    <span class="stat-number" data-target="18">0</span>
+                </h3>
+                <p class="text-gray-500 text-sm font-medium">Santri Binaan Aktif</p>
             </div>
-            <div class="pt-8 md:pt-0">
-                <div class="w-16 h-16 mx-auto bg-green-100 rounded-full flex items-center justify-center mb-4"><i class="fas fa-book-reader text-green-700 text-2xl"></i></div>
-                <h3 class="text-4xl font-black text-gray-800 mb-1 flex justify-center"><span class="stat-number" data-target="5">0</span></h3>
-                <p class="text-gray-500 font-medium">Program Unggulan Terpadu</p>
+            <div class="pt-7 md:pt-0">
+                <div class="w-14 h-14 mx-auto bg-emeraldRich/10 text-emeraldRich rounded-2xl flex items-center justify-center mb-4">
+                    <i class="fas fa-book-reader text-2xl"></i>
+                </div>
+                <h3 class="font-serif text-4xl font-bold text-emeraldDeep mb-1">
+                    <span class="stat-number" data-target="5">0</span>
+                </h3>
+                <p class="text-gray-500 text-sm font-medium">Program Unggulan Terpadu</p>
             </div>
         </div>
     </section>
 
-    <!-- Brosur Pendaftaran -->
-    <section id="brosur" class="py-24 px-4 bg-gray-50 mt-10">
-        <div class="container mx-auto max-w-6xl">
-            <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-green-800 mb-4">Informasi PPDB <span class="text-yellow-600">2027/2028</span></h2>
-                <p class="text-gray-600 text-lg max-w-2xl mx-auto">Waktu Pendaftaran: 13 November - 30 Desember 2026</p>
+    <!-- 3. Informasi & Brosur PPDB -->
+    <section id="brosur" class="py-24 px-4 bg-ivory">
+        <div class="container mx-auto max-w-6xl reveal">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold text-goldDark tracking-[0.25em] uppercase">Penerimaan Santri Baru</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-emeraldDeep mt-2 mb-4">
+                    Informasi PPDB <span class="text-goldDark">2027/2028</span>
+                </h2>
+                <div class="inline-flex items-center gap-2 bg-emeraldRich/10 text-emeraldRich px-5 py-2 rounded-full text-sm font-semibold">
+                    <i class="far fa-calendar-check text-goldDark"></i>
+                    Waktu Pendaftaran: 13 November – 30 Desember 2026
+                </div>
             </div>
 
-            <div class="bg-white rounded-[2rem] shadow-2xl p-6 md:p-10 border border-gray-100 mb-12">
-                <div class="flex flex-col md:flex-row gap-10 items-start">
+            <div class="bg-white rounded-[2rem] shadow-[0_15px_45px_rgba(0,0,0,0.06)] p-6 sm:p-8 lg:p-12 border border-gold/15">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
                     
-                    <div class="w-full md:w-1/2 flex flex-col gap-5">
-                        <div class="relative group cursor-pointer" onclick="openLightbox('brosur1.jpg')">
-                            <img src="brosur1.jpg" alt="Brosur Halaman 1" class="rounded-2xl shadow-lg w-full object-cover transition duration-300 group-hover:opacity-90">
-                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded-2xl flex items-center justify-center">
-                                <span class="bg-green-700 text-white px-5 py-2.5 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-search-plus mr-2"></i>Perbesar Hal. Depan</span>
+                    <!-- Kolom Brosur (Sticky di Desktop) -->
+                    <div class="lg:col-span-5 lg:sticky lg:top-28 flex flex-col gap-5">
+                        <div class="relative group cursor-pointer rounded-2xl overflow-hidden shadow-md border border-gray-100" onclick="openBrosurLightbox(0)">
+                            <img src="brosur1.jpg" alt="Brosur Halaman Depan" class="w-full object-cover transition duration-500 group-hover:scale-[1.03]">
+                            <div class="absolute top-3 left-3 bg-emeraldDeep/85 backdrop-blur-sm text-goldLight text-xs font-semibold px-3.5 py-1.5 rounded-full">
+                                Halaman Depan
+                            </div>
+                            <div class="absolute inset-0 bg-emeraldDeep/0 group-hover:bg-emeraldDeep/35 transition duration-300 flex items-center justify-center">
+                                <span class="bg-white text-emeraldDeep px-5 py-2.5 rounded-full font-bold text-sm opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all shadow-xl">
+                                    <i class="fas fa-search-plus mr-2 text-goldDark"></i>Perbesar Brosur
+                                </span>
                             </div>
                         </div>
-                        <div class="relative group cursor-pointer" onclick="openLightbox('brosur2.jpg')">
-                            <img src="brosur2.jpg" alt="Brosur Halaman 2" class="rounded-2xl shadow-lg w-full object-cover transition duration-300 group-hover:opacity-90">
-                            <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all rounded-2xl flex items-center justify-center">
-                                <span class="bg-green-700 text-white px-5 py-2.5 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-search-plus mr-2"></i>Perbesar Hal. Belakang</span>
+
+                        <div class="relative group cursor-pointer rounded-2xl overflow-hidden shadow-md border border-gray-100" onclick="openBrosurLightbox(1)">
+                            <img src="brosur2.jpg" alt="Brosur Halaman Belakang" class="w-full object-cover transition duration-500 group-hover:scale-[1.03]">
+                            <div class="absolute top-3 left-3 bg-emeraldDeep/85 backdrop-blur-sm text-goldLight text-xs font-semibold px-3.5 py-1.5 rounded-full">
+                                Halaman Belakang
+                            </div>
+                            <div class="absolute inset-0 bg-emeraldDeep/0 group-hover:bg-emeraldDeep/35 transition duration-300 flex items-center justify-center">
+                                <span class="bg-white text-emeraldDeep px-5 py-2.5 rounded-full font-bold text-sm opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all shadow-xl">
+                                    <i class="fas fa-search-plus mr-2 text-goldDark"></i>Perbesar Brosur
+                                </span>
                             </div>
                         </div>
                     </div>
 
-                    <div class="w-full md:w-1/2">
-                        <div class="mb-8">
-                            <h3 class="text-xl font-bold text-green-700 border-b-2 border-yellow-500 pb-2 mb-4"><i class="fas fa-star text-yellow-500 mr-2"></i>Program Unggulan</h3>
-                            <ul class="list-none space-y-3 text-gray-700">
-                                <li class="flex items-start"><i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i><span>Tahfidz Al-Qur'an Intensif</span></li>
-                                <li class="flex items-start"><i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i><span>Bahasa Arab & Ilmu Syar'i</span></li>
-                                <li class="flex items-start"><i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i><span>Kajian Kitab Gundul & Diniyah</span></li>
-                                <li class="flex items-start"><i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i><span>Character Building & Leadership</span></li>
-                                <li class="flex items-start"><i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i><span>Ekstrakurikuler (Olahraga, dll)</span></li>
+                    <!-- Kolom Detail Program -->
+                    <div class="lg:col-span-7 flex flex-col gap-6">
+                        <!-- Program Unggulan -->
+                        <div class="bg-ivory rounded-2xl p-6 sm:p-7 border border-gold/15">
+                            <h3 class="font-serif text-xl font-bold text-emeraldDeep flex items-center gap-3 mb-5 pb-3 border-b border-gold/25">
+                                <span class="w-9 h-9 rounded-xl bg-gold/20 text-goldDark flex items-center justify-center text-base"><i class="fas fa-star"></i></span>
+                                Program Unggulan
+                            </h3>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-gray-700 text-[15px]">
+                                <li class="flex items-start gap-3"><i class="fas fa-check-circle text-emeraldRich mt-1 shrink-0"></i><span>Tahfidz Al-Qur'an Intensif</span></li>
+                                <li class="flex items-start gap-3"><i class="fas fa-check-circle text-emeraldRich mt-1 shrink-0"></i><span>Bahasa Arab &amp; Ilmu Syar'i</span></li>
+                                <li class="flex items-start gap-3"><i class="fas fa-check-circle text-emeraldRich mt-1 shrink-0"></i><span>Kajian Kitab Gundul &amp; Diniyah</span></li>
+                                <li class="flex items-start gap-3"><i class="fas fa-check-circle text-emeraldRich mt-1 shrink-0"></i><span>Character Building &amp; Leadership</span></li>
+                                <li class="flex items-start gap-3 sm:col-span-2"><i class="fas fa-check-circle text-emeraldRich mt-1 shrink-0"></i><span>Ekstrakurikuler (Olahraga, dll)</span></li>
                             </ul>
                         </div>
-                        <div class="mb-8">
-                            <h3 class="text-xl font-bold text-green-700 border-b-2 border-yellow-500 pb-2 mb-4"><i class="fas fa-building text-yellow-500 mr-2"></i>Fasilitas Asrama</h3>
-                            <ul class="list-none space-y-3 text-gray-700">
-                                <li class="flex items-start"><i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i><span>Asrama Nyaman, Bersih & Full AC</span></li>
-                                <li class="flex items-start"><i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i><span><strong>Gratis</strong> Biaya SPP, Gedung, Kitab & Seragam</span></li>
-                                <li class="flex items-start"><i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i><span>Ruang Belajar Mandiri Modern</span></li>
-                                <li class="flex items-start"><i class="fas fa-check-circle text-green-600 mt-1 mr-3"></i><span>Biaya Makan Terjangkau & Fleksibel (Tersedia Kuota Gratis bagi yang tidak mampu)</span></li>
+
+                        <!-- Fasilitas Asrama -->
+                        <div class="bg-ivory rounded-2xl p-6 sm:p-7 border border-gold/15">
+                            <h3 class="font-serif text-xl font-bold text-emeraldDeep flex items-center gap-3 mb-5 pb-3 border-b border-gold/25">
+                                <span class="w-9 h-9 rounded-xl bg-emeraldRich/15 text-emeraldRich flex items-center justify-center text-base"><i class="fas fa-building"></i></span>
+                                Fasilitas Asrama &amp; Beasiswa
+                            </h3>
+                            <ul class="space-y-3.5 text-gray-700 text-[15px]">
+                                <li class="flex items-start gap-3"><i class="fas fa-check-circle text-emeraldRich mt-1 shrink-0"></i><span>Asrama Nyaman, Bersih &amp; Full AC</span></li>
+                                <li class="flex items-start gap-3"><i class="fas fa-check-circle text-emeraldRich mt-1 shrink-0"></i><span><strong class="text-emeraldDeep">Gratis</strong> Biaya SPP, Gedung, Kitab &amp; Seragam</span></li>
+                                <li class="flex items-start gap-3"><i class="fas fa-check-circle text-emeraldRich mt-1 shrink-0"></i><span>Ruang Belajar Mandiri Modern</span></li>
+                                <li class="flex items-start gap-3"><i class="fas fa-check-circle text-emeraldRich mt-1 shrink-0"></i><span>Biaya Makan Terjangkau &amp; Fleksibel (Tersedia Kuota Gratis bagi yang tidak mampu)</span></li>
                             </ul>
                         </div>
-                        <div class="mb-8 bg-gradient-to-br from-green-50 to-green-100 p-8 rounded-2xl border border-green-200 shadow-inner">
-                            <h3 class="text-xl font-bold text-green-800 mb-4"><i class="fas fa-clipboard-list mr-2"></i>Syarat Pendaftaran Utama</h3>
-                            <ul class="list-disc list-inside text-gray-700 text-[15px] space-y-2">
-                                <li>Memiliki Ijazah SMP Sederajat</li>
-                                <li>Bersedia Mentaati Aturan & Tinggal di Asrama</li>
-                                <li>Lulus Ujian Seleksi Penerimaan</li>
-                                <li>Tidak Memiliki Penyakit Menular</li>
+
+                        <!-- Syarat Pendaftaran -->
+                        <div class="bg-gradient-to-br from-emeraldDeep to-emeraldRich text-white rounded-2xl p-6 sm:p-7 shadow-lg relative overflow-hidden">
+                            <div class="absolute -right-8 -bottom-8 text-white/5 text-[120px] pointer-events-none"><i class="fas fa-clipboard-check"></i></div>
+                            <h3 class="font-serif text-xl font-bold text-goldLight flex items-center gap-3 mb-4">
+                                <i class="fas fa-clipboard-list"></i> Syarat Pendaftaran Utama
+                            </h3>
+                            <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-emerald-50/90 text-[15px] relative z-10">
+                                <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-gold shrink-0"></span>Memiliki Ijazah SMP Sederajat</li>
+                                <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-gold shrink-0"></span>Bersedia Tinggal di Asrama</li>
+                                <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-gold shrink-0"></span>Lulus Ujian Seleksi Penerimaan</li>
+                                <li class="flex items-center gap-2.5"><span class="w-1.5 h-1.5 rounded-full bg-gold shrink-0"></span>Tidak Memiliki Penyakit Menular</li>
                             </ul>
                         </div>
-                        <div class="flex flex-col sm:flex-row gap-4 mt-6">
-                            <a href="https://wa.me/6285649265017" target="_blank" class="w-full text-center bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-6 rounded-xl shadow-lg transition transform hover:-translate-y-1"><i class="fab fa-whatsapp text-xl mr-2"></i> Daftar Via WhatsApp</a>
-                        </div>
+
+                        <!-- Tombol Daftar WA -->
+                        <a href="https://wa.me/6285649265017" target="_blank" class="w-full text-center bg-[#25D366] hover:bg-[#1fb857] text-white font-bold py-4 px-6 rounded-2xl shadow-[0_10px_25px_rgba(37,211,102,0.3)] transition-all duration-300 hover:-translate-y-0.5 flex items-center justify-center gap-3 text-lg">
+                            <i class="fab fa-whatsapp text-2xl"></i> Daftar &amp; Konsultasi Via WhatsApp
+                        </a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Galeri Dokumentasi Santri (Total 10 Foto) -->
-    <section id="galeri" class="py-20 px-4 bg-white border-t border-gray-100">
-        <div class="container mx-auto max-w-6xl">
-            <div class="text-center mb-12">
-                <p class="text-sm font-bold text-yellow-600 tracking-widest uppercase mb-3">Dokumentasi</p>
-                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Galeri Kegiatan Santri</h2>
+    <!-- 4. Galeri Dokumentasi Santri (Tata Letak Editorial Simetris 10 Foto) -->
+    <section id="galeri" class="py-24 px-4 bg-white border-t border-gold/15">
+        <div class="container mx-auto max-w-6xl reveal">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold text-goldDark tracking-[0.25em] uppercase">Dokumentasi Kegiatan</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-emeraldDeep mt-2 mb-3">Galeri Santri Permata Ilmu</h2>
+                <p class="text-gray-500 text-sm md:text-base">Potret keseharian santri dalam menghafal Al-Qur'an, belajar di kelas, kegiatan sosial, serta momen pembagian rapor &amp; pencapaian.</p>
             </div>
             
-            <div class="flex flex-wrap justify-center gap-3 mb-12">
-                <button class="filter-btn active bg-green-700 text-white px-6 py-2.5 rounded-full font-semibold shadow-md transition-all" data-filter="semua">Semua</button>
-                <button class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-semibold transition-all" data-filter="akademik">Akademik</button>
-                <button class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-semibold transition-all" data-filter="quran">Hafalan</button>
-                <button class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-semibold transition-all" data-filter="sosial">Sosial</button>
-                <button class="filter-btn bg-gray-100 text-gray-600 hover:bg-gray-200 px-6 py-2.5 rounded-full font-semibold transition-all" data-filter="prestasi">Rapor & Pencapaian</button>
+            <!-- Tombol Filter dengan Jumlah Foto -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-12">
+                <button class="filter-btn active bg-emeraldDeep text-goldLight border border-emeraldDeep px-5 py-2.5 rounded-full text-sm font-semibold shadow-md transition-all" data-filter="semua">
+                    Semua <span class="ml-1 opacity-80 text-xs">(10)</span>
+                </button>
+                <button class="filter-btn bg-ivory text-gray-600 hover:bg-ivoryWarm border border-gold/20 px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="quran">
+                    Hafalan <span class="ml-1 opacity-70 text-xs">(2)</span>
+                </button>
+                <button class="filter-btn bg-ivory text-gray-600 hover:bg-ivoryWarm border border-gold/20 px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="akademik">
+                    Akademik <span class="ml-1 opacity-70 text-xs">(3)</span>
+                </button>
+                <button class="filter-btn bg-ivory text-gray-600 hover:bg-ivoryWarm border border-gold/20 px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="sosial">
+                    Sosial <span class="ml-1 opacity-70 text-xs">(2)</span>
+                </button>
+                <button class="filter-btn bg-ivory text-gray-600 hover:bg-ivoryWarm border border-gold/20 px-5 py-2.5 rounded-full text-sm font-semibold transition-all" data-filter="prestasi">
+                    Rapor &amp; Pencapaian <span class="ml-1 opacity-70 text-xs">(3)</span>
+                </button>
             </div>
 
-            <!-- Area Grid Foto -->
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-5 md:gap-8" id="gallery-container">
+            <!-- Grid Editorial 6 Kolom: 2 (Hafalan) + 3 (Akademik) + 2 (Sosial) + 3 (Rapor & Pencapaian) = Simetris di Semua Filter -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-6 gap-5 md:gap-6" id="gallery-container">
                 
-                <!-- 1. Foto Akademik -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="akademik" onclick="openLightbox('galeri1.jpeg')">
-                    <img src="galeri1.jpeg" onerror="this.style.display='none'" alt="Foto Akademik" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                <!-- BARIS 1: HAFALAN (2 Kartu Lebar) -->
+                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="quran" data-src="galeri7.jpeg" data-title="Halaqah & Hafalan Al-Qur'an" data-badge="Hafalan" onclick="openGalleryLightbox(this)">
+                    <img src="galeri7.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Halaqah & Hafalan Al-Qur'an" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-gold/90 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Hafalan</span>
                     </div>
-                </div>
-                
-                <!-- 2. Foto Akademik -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="akademik" onclick="openLightbox('galeri2.jpeg')">
-                    <img src="galeri2.jpeg" onerror="this.style.display='none'" alt="Foto Akademik" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
-                    </div>
-                </div>
-                
-                <!-- 3. Foto Akademik -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="akademik" onclick="openLightbox('galeri3.jpeg')">
-                    <img src="galeri3.jpeg" onerror="this.style.display='none'" alt="Foto Akademik" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <div>
+                            <h4 class="font-serif font-bold text-lg leading-snug">Halaqah &amp; Tahfidz Al-Qur'an</h4>
+                            <p class="text-xs text-emerald-100/80 mt-0.5">Pembinaan setoran dan muraja'ah harian</p>
+                        </div>
+                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition">
+                            <i class="fas fa-expand-alt text-sm"></i>
+                        </span>
                     </div>
                 </div>
 
-                <!-- 4. Foto Sosial -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="sosial" onclick="openLightbox('galeri4.jpeg')">
-                    <img src="galeri4.jpeg" onerror="this.style.display='none'" alt="Foto Sosial" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="quran" data-src="galeri8.jpeg" data-title="Setoran Hafalan Santri" data-badge="Hafalan" onclick="openGalleryLightbox(this)">
+                    <img src="galeri8.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Setoran Hafalan Santri" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-gold/90 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Hafalan</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <div>
+                            <h4 class="font-serif font-bold text-lg leading-snug">Program Tahfidz Intensif</h4>
+                            <p class="text-xs text-emerald-100/80 mt-0.5">Bimbingan tajwid dan kelancaran bacaan</p>
+                        </div>
+                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition">
+                            <i class="fas fa-expand-alt text-sm"></i>
+                        </span>
                     </div>
                 </div>
 
-                <!-- 5. Foto Sosial -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="sosial" onclick="openLightbox('galeri5.jpeg')">
-                    <img src="galeri5.jpeg" onerror="this.style.display='none'" alt="Foto Sosial" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                <!-- BARIS 2: AKADEMIK (3 Kartu Seimbang) -->
+                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="akademik" data-src="galeri1.jpeg" data-title="Kegiatan Belajar & Kajian Ilmu" data-badge="Akademik" onclick="openGalleryLightbox(this)">
+                    <img src="galeri1.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Akademik 1" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-emeraldDeep/80 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Akademik</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <h4 class="font-serif font-bold text-base leading-snug">Kajian Ilmu Syar'i</h4>
+                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-xs"></i>
+                        </span>
                     </div>
                 </div>
 
-                <!-- 7. Foto Hafalan -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="quran" onclick="openLightbox('galeri7.jpeg')">
-                    <img src="galeri7.jpeg" onerror="this.style.display='none'" alt="Foto Hafalan" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="akademik" data-src="galeri2.jpeg" data-title="Pembelajaran Kelas Diniyah" data-badge="Akademik" onclick="openGalleryLightbox(this)">
+                    <img src="galeri2.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Akademik 2" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-emeraldDeep/80 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Akademik</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <h4 class="font-serif font-bold text-base leading-snug">Pembelajaran Kelas</h4>
+                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-xs"></i>
+                        </span>
                     </div>
                 </div>
 
-                <!-- 8. Foto Hafalan -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="quran" onclick="openLightbox('galeri8.jpeg')">
-                    <img src="galeri8.jpeg" onerror="this.style.display='none'" alt="Foto Hafalan" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="akademik" data-src="galeri3.jpeg" data-title="Diskusi & Pendalaman Materi" data-badge="Akademik" onclick="openGalleryLightbox(this)">
+                    <img src="galeri3.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Akademik 3" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-emeraldDeep/80 backdrop-blur-sm text-goldLight border border-gold/40 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Akademik</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <h4 class="font-serif font-bold text-base leading-snug">Pendalaman Materi</h4>
+                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-xs"></i>
+                        </span>
                     </div>
                 </div>
 
-                <!-- 9. Foto Rapor & Pencapaian -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="prestasi" onclick="openLightbox('galeri9.jpeg')">
-                    <img src="galeri9.jpeg" onerror="this.style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 1" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                <!-- BARIS 3: SOSIAL (2 Kartu Lebar) -->
+                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="sosial" data-src="galeri4.jpeg" data-title="Kebersamaan & Kegiatan Sosial Santri" data-badge="Sosial" onclick="openGalleryLightbox(this)">
+                    <img src="galeri4.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Sosial 1" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-white/90 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Sosial</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <div>
+                            <h4 class="font-serif font-bold text-lg leading-snug">Ukhuwah &amp; Kegiatan Sosial</h4>
+                            <p class="text-xs text-emerald-100/80 mt-0.5">Membangun kepedulian dan kebersamaan santri</p>
+                        </div>
+                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition">
+                            <i class="fas fa-expand-alt text-sm"></i>
+                        </span>
                     </div>
                 </div>
 
-                <!-- 10. Foto Rapor & Pencapaian -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="prestasi" onclick="openLightbox('galeri10.jpeg')">
-                    <img src="galeri10.jpeg" onerror="this.style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 2" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                <div class="gallery-item md:col-span-3 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-72 md:h-80" data-category="sosial" data-src="galeri5.jpeg" data-title="Aktivitas Luar Kelas & Karakter" data-badge="Sosial" onclick="openGalleryLightbox(this)">
+                    <img src="galeri5.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Sosial 2" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-emeraldDeep/15 to-transparent opacity-85 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-white/90 backdrop-blur-sm text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Sosial</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <div>
+                            <h4 class="font-serif font-bold text-lg leading-snug">Pembinaan Karakter &amp; Kebersamaan</h4>
+                            <p class="text-xs text-emerald-100/80 mt-0.5">Melatih kemandirian serta kerja sama tim</p>
+                        </div>
+                        <span class="w-9 h-9 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition">
+                            <i class="fas fa-expand-alt text-sm"></i>
+                        </span>
                     </div>
                 </div>
 
-                <!-- 11. Foto Rapor & Pencapaian -->
-                <div class="gallery-item rounded-2xl overflow-hidden shadow-md cursor-pointer group relative" data-category="prestasi" onclick="openLightbox('galeri11.jpeg')">
-                    <img src="galeri11.jpeg" onerror="this.style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 3" class="w-full h-56 md:h-72 object-cover transform transition duration-700 group-hover:scale-110">
-                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition duration-300 flex items-center justify-center">
-                        <span class="bg-white text-gray-800 px-4 py-2 rounded-full font-bold opacity-0 group-hover:opacity-100 transform scale-75 group-hover:scale-100 transition-all shadow-lg"><i class="fas fa-expand mr-2"></i>Lihat Foto</span>
+                <!-- BARIS 4: RAPOR & PENCAPAIAN (3 Kartu Seimbang) -->
+                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="prestasi" data-src="galeri9.jpeg" data-title="Pembagian Rapor & Evaluasi Santri" data-badge="Rapor & Pencapaian" onclick="openGalleryLightbox(this)">
+                    <img src="galeri9.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 1" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-gradient-to-r from-gold to-goldLight text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Rapor &amp; Pencapaian</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <h4 class="font-serif font-bold text-base leading-snug">Pembagian Rapor Santri</h4>
+                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-xs"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="prestasi" data-src="galeri10.jpeg" data-title="Apresiasi Pencapaian Santri" data-badge="Rapor & Pencapaian" onclick="openGalleryLightbox(this)">
+                    <img src="galeri10.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 2" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-gradient-to-r from-gold to-goldLight text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Rapor &amp; Pencapaian</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <h4 class="font-serif font-bold text-base leading-snug">Apresiasi Prestasi Santri</h4>
+                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-xs"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="gallery-item md:col-span-2 rounded-3xl overflow-hidden shadow-md hover:shadow-2xl cursor-pointer group relative bg-emeraldDeep h-64 md:h-72" data-category="prestasi" data-src="galeri11.jpeg" data-title="Momen Kebanggaan Santri RQ" data-badge="Rapor & Pencapaian" onclick="openGalleryLightbox(this)">
+                    <img src="galeri11.jpeg" onerror="this.closest('.gallery-item').style.display='none'" alt="Kegiatan Rapor & Pencapaian Santri 3" class="w-full h-full object-cover transform transition duration-700 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-gradient-to-t from-emeraldDeep/85 via-transparent to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute top-4 left-4">
+                        <span class="bg-gradient-to-r from-gold to-goldLight text-emeraldDeep text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full shadow">Rapor &amp; Pencapaian</span>
+                    </div>
+                    <div class="absolute bottom-4 left-5 right-5 flex items-end justify-between text-white">
+                        <h4 class="font-serif font-bold text-base leading-snug">Pencapaian &amp; Evaluasi</h4>
+                        <span class="w-8 h-8 rounded-full bg-white/15 backdrop-blur-md flex items-center justify-center text-goldLight group-hover:bg-gold group-hover:text-emeraldDeep transition shrink-0">
+                            <i class="fas fa-expand-alt text-xs"></i>
+                        </span>
                     </div>
                 </div>
 
@@ -307,234 +539,363 @@
         </div>
     </section>
 
-    <!-- 3. Bagian Tanya Jawab (FAQ) -->
-    <section id="faq" class="py-20 px-4 bg-gray-50 border-t border-gray-100">
-        <div class="container mx-auto max-w-4xl">
-            <div class="text-center mb-12">
-                <p class="text-sm font-bold text-yellow-600 tracking-widest uppercase mb-3">Tanya Jawab</p>
-                <h2 class="text-3xl font-bold text-gray-800 mb-4">Pertanyaan yang Sering Diajukan</h2>
+    <!-- 5. Tanya Jawab (FAQ) -->
+    <section id="faq" class="py-24 px-4 bg-ivory border-t border-gold/15">
+        <div class="container mx-auto max-w-4xl reveal">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold text-goldDark tracking-[0.25em] uppercase">Tanya Jawab</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-emeraldDeep mt-2">Pertanyaan yang Sering Diajukan</h2>
             </div>
             
             <div class="space-y-4">
-                <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition">
-                    <button onclick="toggleFAQ('faq1', 'icon1')" class="w-full px-8 py-5 text-left flex justify-between items-center focus:outline-none">
-                        <span class="font-bold text-gray-800 text-lg">Apakah Ijazah Paket C diakui oleh Negara?</span>
-                        <i id="icon1" class="fas fa-chevron-down text-green-700 transition-transform duration-300"></i>
+                <div class="bg-white border border-gold/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition">
+                    <button onclick="toggleFAQ('faq1', 'icon1')" class="w-full px-6 sm:px-8 py-5 text-left flex justify-between items-center gap-4 focus:outline-none">
+                        <span class="font-bold text-emeraldDeep text-base sm:text-lg">Apakah Ijazah Paket C diakui oleh Negara?</span>
+                        <span class="w-8 h-8 rounded-full bg-ivory flex items-center justify-center shrink-0">
+                            <i id="icon1" class="fas fa-chevron-down text-emeraldRich text-sm transition-transform duration-300"></i>
+                        </span>
                     </button>
-                    <div id="faq1" class="hidden px-8 pb-6 text-gray-600 border-t border-gray-100 pt-4">
+                    <div id="faq1" class="hidden px-6 sm:px-8 pb-6 text-gray-600 leading-relaxed border-t border-ivoryWarm pt-4 text-[15px]">
                         Ya, Ijazah Paket C yang didapatkan berstatus resmi dan setara dengan ijazah SMA pada umumnya. Lulusan dapat menggunakan ijazah ini untuk melamar pekerjaan atau melanjutkan kuliah ke Perguruan Tinggi Negeri (PTN) maupun Swasta.
                     </div>
                 </div>
-                <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition">
-                    <button onclick="toggleFAQ('faq2', 'icon2')" class="w-full px-8 py-5 text-left flex justify-between items-center focus:outline-none">
-                        <span class="font-bold text-gray-800 text-lg">Berapa biaya pendaftarannya?</span>
-                        <i id="icon2" class="fas fa-chevron-down text-green-700 transition-transform duration-300"></i>
+
+                <div class="bg-white border border-gold/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition">
+                    <button onclick="toggleFAQ('faq2', 'icon2')" class="w-full px-6 sm:px-8 py-5 text-left flex justify-between items-center gap-4 focus:outline-none">
+                        <span class="font-bold text-emeraldDeep text-base sm:text-lg">Berapa biaya pendaftarannya?</span>
+                        <span class="w-8 h-8 rounded-full bg-ivory flex items-center justify-center shrink-0">
+                            <i id="icon2" class="fas fa-chevron-down text-emeraldRich text-sm transition-transform duration-300"></i>
+                        </span>
                     </button>
-                    <div id="faq2" class="hidden px-8 pb-6 text-gray-600 border-t border-gray-100 pt-4">
+                    <div id="faq2" class="hidden px-6 sm:px-8 pb-6 text-gray-600 leading-relaxed border-t border-ivoryWarm pt-4 text-[15px]">
                         Pendidikan di Rumah Qur'an Permata Ilmu (meliputi Uang SPP, Gedung, Seragam, dan Kitab) adalah GRATIS, kami sediakan melalui program Beasiswa. Santri hanya dikenakan biaya untuk uang makan sehari-hari (tersedia subsidi/gratis bagi santri tidak mampu).
                     </div>
                 </div>
-                <div class="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition">
-                    <button onclick="toggleFAQ('faq3', 'icon3')" class="w-full px-8 py-5 text-left flex justify-between items-center focus:outline-none">
-                        <span class="font-bold text-gray-800 text-lg">Apakah santri wajib tinggal di asrama?</span>
-                        <i id="icon3" class="fas fa-chevron-down text-green-700 transition-transform duration-300"></i>
+
+                <div class="bg-white border border-gold/20 rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition">
+                    <button onclick="toggleFAQ('faq3', 'icon3')" class="w-full px-6 sm:px-8 py-5 text-left flex justify-between items-center gap-4 focus:outline-none">
+                        <span class="font-bold text-emeraldDeep text-base sm:text-lg">Apakah santri wajib tinggal di asrama?</span>
+                        <span class="w-8 h-8 rounded-full bg-ivory flex items-center justify-center shrink-0">
+                            <i id="icon3" class="fas fa-chevron-down text-emeraldRich text-sm transition-transform duration-300"></i>
+                        </span>
                     </button>
-                    <div id="faq3" class="hidden px-8 pb-6 text-gray-600 border-t border-gray-100 pt-4">
-                        Ya, untuk mendukung program tahfidz yang intensif dan pembentukan karakter (character building), setiap santri diwajibkan menetap di asrama pada hari aktif (Senin - Jum'at).
+                    <div id="faq3" class="hidden px-6 sm:px-8 pb-6 text-gray-600 leading-relaxed border-t border-ivoryWarm pt-4 text-[15px]">
+                        Ya, untuk mendukung program tahfidz yang intensif dan pembentukan karakter (<em>character building</em>), setiap santri diwajibkan menetap di asrama pada hari aktif (Senin - Jum'at).
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 4. Testimoni Singkat -->
-    <section class="py-24 px-4 bg-green-900 text-white relative overflow-hidden">
-        <div class="absolute -right-10 top-5 opacity-10"><i class="fas fa-quote-right text-[250px]"></i></div>
-        <div class="absolute -left-10 bottom-5 opacity-10"><i class="fas fa-star-and-crescent text-[150px]"></i></div>
-        
-        <div class="container mx-auto max-w-4xl relative z-10">
+    <!-- 6. Testimoni Wali Santri -->
+    <section class="py-24 px-4 bg-emeraldDeep islamic-pattern text-white relative overflow-hidden">
+        <div class="container mx-auto max-w-4xl relative z-10 reveal">
             <div class="text-center mb-12">
-                <h2 class="text-3xl md:text-4xl font-bold text-gold mb-4">Kata Mereka</h2>
-                <p class="text-gray-300">Kesan dan pesan asli dari Wali Santri kami.</p>
+                <span class="text-xs font-bold text-gold tracking-[0.25em] uppercase">Testimoni Asli</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-white mt-2 mb-3">Kata Wali Santri</h2>
+                <p class="text-emerald-100/75 text-sm md:text-base">Kesan dan pesan langsung dari orang tua santri kami.</p>
             </div>
             
-            <div class="bg-white/10 backdrop-blur-md p-10 md:p-14 rounded-[2rem] border border-white/20 shadow-2xl relative">
-                <i class="fas fa-quote-left text-5xl text-gold/30 absolute top-8 left-8"></i>
+            <div class="bg-white/[0.07] backdrop-blur-md p-8 sm:p-12 md:p-14 rounded-[2rem] border border-gold/25 shadow-2xl relative">
+                <div class="flex justify-center mb-6 text-gold text-3xl opacity-80">
+                    <i class="fas fa-quote-left"></i>
+                </div>
                 
-                <p class="text-gray-100 italic mb-10 leading-relaxed text-lg md:text-xl text-center relative z-10 px-4 md:px-8">
+                <p class="font-serif text-emerald-50 italic mb-10 leading-relaxed text-lg sm:text-xl md:text-2xl text-center">
                     "Alhamdulilah anak kami insyaallah tidak ada kendala ustadz, kalau pulang selalu saya tanya bagaimana sekolahmu nyaman tidak teman-teman... ustadz mu bagaimana... Alhamdulilah dia menikmati proses untuk belajar di RQ... dan anak kami selalu membantu pekerjaan kami di rumah."
                 </p>
                 
-                <div class="flex flex-col items-center justify-center gap-4">
-                    <div class="w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-600 text-black rounded-full flex items-center justify-center font-black text-2xl shadow-lg border-2 border-white/50">U</div>
+                <div class="flex flex-col items-center justify-center gap-3">
+                    <div class="w-14 h-14 bg-gradient-to-br from-gold to-goldLight text-emeraldDeep rounded-full flex items-center justify-center font-serif font-bold text-2xl shadow-lg ring-4 ring-gold/20">U</div>
                     <div class="text-center">
-                        <h4 class="font-bold text-white text-xl tracking-wide">Ummu Fulan</h4>
-                        <p class="text-sm text-gold font-medium uppercase tracking-widest mt-1">Wali Santri RQ</p>
+                        <h4 class="font-bold text-white text-lg tracking-wide">Ummu Fulan</h4>
+                        <p class="text-xs text-goldLight font-semibold uppercase tracking-[0.2em] mt-0.5">Wali Santri RQ</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Berita -->
-    <section id="kegiatan" class="py-20 px-4 bg-gray-50 border-t border-gray-100">
-        <div class="container mx-auto max-w-5xl">
-            <div class="text-center mb-12">
-                <p class="text-sm font-bold text-yellow-600 tracking-widest uppercase mb-3">Informasi</p>
-                <h2 class="text-3xl font-bold text-gray-800 mb-4">Pengumuman & Berita</h2>
+    <!-- 7. Pengumuman & Berita -->
+    <section id="kegiatan" class="py-24 px-4 bg-ivory border-t border-gold/15">
+        <div class="container mx-auto max-w-5xl reveal">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold text-goldDark tracking-[0.25em] uppercase">Informasi Terbaru</span>
+                <h2 class="font-serif text-3xl md:text-4xl font-bold text-emeraldDeep mt-2">Pengumuman &amp; Berita</h2>
             </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100 transform transition duration-300 hover:-translate-y-1 hover:shadow-xl relative overflow-hidden">
-                    <div class="absolute top-0 left-0 w-1 h-full bg-green-600"></div>
-                    <p class="text-sm text-yellow-600 font-bold mb-2 flex items-center"><i class="far fa-calendar-alt mr-2"></i> 13 Nov 2026</p>
-                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Pendaftaran Dibuka</h3>
-                    <p class="text-gray-600 leading-relaxed">Pendaftaran untuk Program Beasiswa Tahfidz Al-Qur'an & Ilmu Syar'i (Setara SMA) telah dibuka hingga 30 Desember 2026.</p>
-                </div>
-                <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100 transform transition duration-300 hover:-translate-y-1 hover:shadow-xl relative overflow-hidden">
-                    <div class="absolute top-0 left-0 w-1 h-full bg-yellow-500"></div>
-                    <p class="text-sm text-yellow-600 font-bold mb-2 flex items-center"><i class="far fa-calendar-alt mr-2"></i> 01 Nov 2026</p>
-                    <h3 class="text-2xl font-bold text-gray-800 mb-3">Ikuti Kami di Instagram</h3>
-                    <p class="text-gray-600 leading-relaxed">Untuk mendapatkan update kegiatan harian, pastikan Anda mem-follow Instagram resmi kami @rq_permatailmu.</p>
-                </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+                <article class="bg-white rounded-3xl shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-xl p-8 border border-gold/15 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 bg-emeraldRich/10 text-emeraldRich text-xs font-bold px-3.5 py-1.5 rounded-full mb-5">
+                            <i class="far fa-calendar-alt"></i> 13 November 2026
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-emeraldDeep mb-3">Pendaftaran Santri Baru Dibuka</h3>
+                        <p class="text-gray-600 leading-relaxed text-[15px]">
+                            Pendaftaran untuk Program Beasiswa Tahfidz Al-Qur'an &amp; Ilmu Syar'i (Setara SMA) telah dibuka hingga 30 Desember 2026.
+                        </p>
+                    </div>
+                    <a href="#brosur" class="inline-flex items-center gap-2 text-emeraldRich font-bold text-sm mt-6 hover:text-goldDark transition">
+                        Lihat Brosur PPDB <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </article>
+
+                <article class="bg-white rounded-3xl shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-xl p-8 border border-gold/15 transition-all duration-300 hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 bg-gold/15 text-goldDark text-xs font-bold px-3.5 py-1.5 rounded-full mb-5">
+                            <i class="far fa-calendar-alt"></i> 01 November 2026
+                        </div>
+                        <h3 class="font-serif text-2xl font-bold text-emeraldDeep mb-3">Ikuti Kami di Instagram</h3>
+                        <p class="text-gray-600 leading-relaxed text-[15px]">
+                            Untuk mendapatkan update kegiatan harian santri, dokumentasi murottal, dan informasi terbaru, ikuti akun resmi kami <strong>@rq_permatailmu</strong>.
+                        </p>
+                    </div>
+                    <a href="https://www.instagram.com/rq_permatailmu?utm_source=ig_web_button_share_sheet&cplk=ZDNlZDc0MzIxNw==" target="_blank" class="inline-flex items-center gap-2 text-emeraldRich font-bold text-sm mt-6 hover:text-goldDark transition">
+                        Kunjungi Instagram <i class="fas fa-arrow-right text-xs"></i>
+                    </a>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- Kontak & Footer -->
-    <section id="kontak" class="py-24 px-4 bg-white border-t border-gray-100">
-        <div class="container mx-auto max-w-4xl text-center">
-            <h2 class="text-3xl font-bold text-gray-800 mb-10">Hubungi & Kunjungi Kami</h2>
+    <!-- 8. Kontak & Lokasi -->
+    <section id="kontak" class="py-24 px-4 bg-white border-t border-gold/15">
+        <div class="container mx-auto max-w-4xl text-center reveal">
+            <span class="text-xs font-bold text-goldDark tracking-[0.25em] uppercase">Silaturahmi</span>
+            <h2 class="font-serif text-3xl md:text-4xl font-bold text-emeraldDeep mt-2 mb-10">Hubungi &amp; Kunjungi Kami</h2>
             
-            <a href="https://www.google.com/maps/search/?api=1&query=Jl.+kav.+Griya+Sejahtera+bloc+C+61,+Keboanomas,+Gedangan,+Sidoarjo" target="_blank" class="block mb-12 text-gray-700 bg-gray-50 hover:bg-gray-100 p-10 rounded-[2rem] shadow-inner border border-gray-200 max-w-2xl mx-auto transition transform hover:-translate-y-2 cursor-pointer group">
-                <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-red-200 transition">
-                    <i class="fas fa-map-marker-alt text-red-500 text-3xl animate-bounce"></i>
+            <!-- Kartu Lokasi (Klik ke Google Maps) -->
+            <a href="https://www.google.com/maps/search/?api=1&query=Jl.+kav.+Griya+Sejahtera+bloc+C+61,+Keboanomas,+Gedangan,+Sidoarjo" target="_blank" class="block mb-10 bg-ivory hover:bg-ivoryWarm p-8 sm:p-10 rounded-[2rem] border border-gold/25 shadow-sm hover:shadow-xl max-w-2xl mx-auto transition-all duration-300 hover:-translate-y-1 group">
+                <div class="w-16 h-16 bg-emeraldRich/10 group-hover:bg-emeraldRich text-emeraldRich group-hover:text-goldLight rounded-2xl flex items-center justify-center mx-auto mb-5 transition duration-300">
+                    <i class="fas fa-map-marker-alt text-2xl"></i>
                 </div>
-                <h3 class="font-bold text-2xl mb-4 text-gray-800 group-hover:text-green-700 transition">Lokasi Asrama & Belajar</h3>
-                <p class="text-lg leading-relaxed text-gray-600">Jl. kav. Griya Sejahtera bloc C 61,<br>Keboanomas, Gedangan, Sidoarjo.</p>
-                <div class="mt-4 inline-block bg-white px-4 py-2 rounded-full text-sm font-bold text-green-700 shadow-sm border border-green-100 group-hover:shadow-md transition">
-                    <i class="fas fa-external-link-alt mr-2"></i>Buka di Google Maps
-                </div>
+                <h3 class="font-serif font-bold text-2xl mb-3 text-emeraldDeep">Lokasi Asrama &amp; Belajar</h3>
+                <p class="text-base sm:text-lg leading-relaxed text-gray-600 mb-6">
+                    Jl. kav. Griya Sejahtera bloc C 61,<br>Keboanomas, Gedangan, Sidoarjo.
+                </p>
+                <span class="inline-flex items-center gap-2 bg-white px-6 py-2.5 rounded-full text-sm font-bold text-emeraldRich shadow-sm border border-gold/30 group-hover:border-emeraldRich transition">
+                    <i class="fas fa-directions text-goldDark"></i> Buka Rute di Google Maps
+                </span>
             </a>
             
-            <div class="flex flex-col sm:flex-row justify-center items-center gap-5">
-                <a href="https://wa.me/6285649265017" target="_blank" class="flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1ebd5a] text-white font-bold py-4 px-8 rounded-full shadow-lg transition-transform transform hover:-translate-y-1 w-full sm:w-auto text-lg"><i class="fab fa-whatsapp text-2xl"></i> Admin Pendaftaran</a>
-                <a href="https://www.instagram.com/rq_permatailmu?utm_source=ig_web_button_share_sheet&cplk=ZDNlZDc0MzIxNw==" target="_blank" class="flex items-center justify-center gap-3 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] hover:opacity-90 text-white font-bold py-4 px-8 rounded-full shadow-lg transition-transform transform hover:-translate-y-1 w-full sm:w-auto text-lg"><i class="fab fa-instagram text-2xl"></i> Instagram</a>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="https://wa.me/6285649265017" target="_blank" class="flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#1fb857] text-white font-bold py-4 px-8 rounded-full shadow-lg transition-all duration-300 hover:-translate-y-0.5 w-full sm:w-auto text-base">
+                    <i class="fab fa-whatsapp text-xl"></i> Admin Pendaftaran
+                </a>
+                <a href="https://www.instagram.com/rq_permatailmu?utm_source=ig_web_button_share_sheet&cplk=ZDNlZDc0MzIxNw==" target="_blank" class="flex items-center justify-center gap-3 bg-gradient-to-r from-[#833ab4] via-[#fd1d1d] to-[#fcb045] hover:opacity-95 text-white font-bold py-4 px-8 rounded-full shadow-lg transition-all duration-300 hover:-translate-y-0.5 w-full sm:w-auto text-base">
+                    <i class="fab fa-instagram text-xl"></i> @rq_permatailmu
+                </a>
             </div>
         </div>
     </section>
 
-    <footer class="bg-gray-900 text-white text-center py-8 border-t-4 border-yellow-600">
-        <p class="text-sm text-gray-400">&copy; 2026 Rumah Qur'an Permata Ilmu. All rights reserved.</p>
+    <!-- Footer -->
+    <footer class="bg-emeraldDeep islamic-pattern text-white py-10 px-4 border-t-2 border-gold/40">
+        <div class="container mx-auto max-w-6xl flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+            <div class="flex items-center gap-3">
+                <img src="logo.jpeg" alt="Logo" class="h-10 w-10 object-cover rounded-full border border-gold">
+                <div>
+                    <p class="font-serif text-gold font-bold text-base">Rumah Qur'an Permata Ilmu</p>
+                    <p class="text-xs text-emerald-100/60">Gedangan, Sidoarjo — Jawa Timur</p>
+                </div>
+            </div>
+            <p class="text-xs text-emerald-100/60">&copy; 2026 Rumah Qur'an Permata Ilmu. All rights reserved.</p>
+        </div>
     </footer>
 
-    <!-- 5. Tombol WhatsApp Melayang -->
-    <a href="https://wa.me/6285649265017" target="_blank" title="Chat dengan Admin" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-[0_4px_20px_rgba(37,211,102,0.5)] transition-transform transform hover:scale-110 z-50 animate-bounce cursor-pointer">
+    <!-- Tombol WhatsApp Melayang -->
+    <a href="https://wa.me/6285649265017" target="_blank" title="Chat dengan Admin" class="fixed bottom-6 right-6 bg-[#25D366] hover:bg-[#1fb857] text-white w-14 h-14 sm:w-16 sm:h-16 rounded-full flex items-center justify-center text-2xl sm:text-3xl shadow-[0_8px_25px_rgba(37,211,102,0.45)] transition-transform duration-300 hover:scale-110 z-50">
         <i class="fab fa-whatsapp"></i>
     </a>
 
-    <!-- Modal Lightbox Galeri -->
+    <!-- Modal Lightbox Interaktif (Dengan Panah Geser & Keterangan) -->
     <div id="lightbox-modal" class="fixed inset-0 bg-black/95 z-[100] hidden items-center justify-center p-4 md:p-8 opacity-0 transition-opacity duration-300 backdrop-blur-lg">
-        <button onclick="closeLightbox()" class="absolute top-4 right-4 md:top-8 md:right-8 bg-red-600 hover:bg-red-700 text-white w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center text-2xl shadow-[0_0_20px_rgba(220,38,38,0.5)] transition-transform transform hover:scale-110 z-[110]">
+        <!-- Tombol Tutup -->
+        <button onclick="closeLightbox()" aria-label="Tutup" class="absolute top-4 right-4 md:top-6 md:right-6 bg-white/10 hover:bg-red-600 text-white w-11 h-11 md:w-12 md:h-12 rounded-full flex items-center justify-center text-xl transition z-[120]">
             <i class="fas fa-times"></i>
         </button>
-        <div class="relative w-full max-w-5xl flex justify-center items-center h-full max-h-[85vh]">
-            <img id="lightbox-img" src="" class="max-w-full max-h-full object-contain rounded-xl shadow-2xl transform scale-95 transition-transform duration-300">
+
+        <!-- Panah Sebelumnya -->
+        <button id="lb-prev" onclick="changeLightbox(-1)" aria-label="Foto Sebelumnya" class="absolute left-3 md:left-8 bg-white/10 hover:bg-gold hover:text-emeraldDeep text-white w-11 h-11 md:w-13 md:h-13 rounded-full flex items-center justify-center text-lg transition z-[120]">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <!-- Konten Gambar & Keterangan -->
+        <div class="relative w-full max-w-5xl flex flex-col items-center justify-center max-h-[88vh]">
+            <img id="lightbox-img" src="" alt="Pratinjau Foto" class="max-w-full max-h-[75vh] object-contain rounded-2xl shadow-2xl transform scale-95 transition-transform duration-300">
+            <div class="mt-4 text-center px-4">
+                <span id="lightbox-badge" class="inline-block bg-gold/20 text-goldLight text-[11px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-1.5"></span>
+                <p id="lightbox-caption" class="text-white font-serif text-lg md:text-xl font-semibold"></p>
+                <p id="lightbox-counter" class="text-gray-400 text-xs mt-1"></p>
+            </div>
         </div>
+
+        <!-- Panah Berikutnya -->
+        <button id="lb-next" onclick="changeLightbox(1)" aria-label="Foto Berikutnya" class="absolute right-3 md:right-8 bg-white/10 hover:bg-gold hover:text-emeraldDeep text-white w-11 h-11 md:w-13 md:h-13 rounded-full flex items-center justify-center text-lg transition z-[120]">
+            <i class="fas fa-chevron-right"></i>
+        </button>
     </div>
 
-    <!-- Script Javascript Utama -->
+    <!-- Script Javascript -->
     <script>
         // Menu Mobile
-        const btn = document.getElementById('mobile-btn');
-        const menu = document.getElementById('mobile-menu');
-        document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', () => menu.classList.add('hidden')));
-        btn.addEventListener('click', () => menu.classList.toggle('hidden'));
+        const mobileBtn = document.getElementById('mobile-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        });
 
         // Filter Galeri
         const filterBtns = document.querySelectorAll('.filter-btn');
         const galleryItems = document.querySelectorAll('.gallery-item');
+
         filterBtns.forEach(btn => {
             btn.addEventListener('click', () => {
                 filterBtns.forEach(b => {
-                    b.classList.remove('bg-green-700', 'text-white');
-                    b.classList.add('bg-gray-100', 'text-gray-600');
+                    b.classList.remove('active', 'bg-emeraldDeep', 'text-goldLight', 'border-emeraldDeep', 'shadow-md');
+                    b.classList.add('bg-ivory', 'text-gray-600', 'border-gold/20');
                 });
-                btn.classList.add('bg-green-700', 'text-white');
-                btn.classList.remove('bg-gray-100', 'text-gray-600');
+                btn.classList.add('active', 'bg-emeraldDeep', 'text-goldLight', 'border-emeraldDeep', 'shadow-md');
+                btn.classList.remove('bg-ivory', 'text-gray-600', 'border-gold/20');
 
                 const filterValue = btn.getAttribute('data-filter');
                 galleryItems.forEach(item => {
-                    item.style.display = (filterValue === 'semua' || item.getAttribute('data-category') === filterValue) ? 'block' : 'none';
+                    const match = (filterValue === 'semua' || item.getAttribute('data-category') === filterValue);
+                    item.style.display = match ? 'block' : 'none';
                 });
             });
         });
 
-        // Lightbox Galeri
+        // Lightbox Interaktif (Mendukung Galeri & Brosur)
         const lightbox = document.getElementById('lightbox-modal');
         const lightboxImg = document.getElementById('lightbox-img');
-        function openLightbox(imgSrc) {
-            lightboxImg.src = imgSrc;
+        const lightboxBadge = document.getElementById('lightbox-badge');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const lightboxCounter = document.getElementById('lightbox-counter');
+        const lbPrev = document.getElementById('lb-prev');
+        const lbNext = document.getElementById('lb-next');
+
+        let currentItems = [];
+        let currentIndex = 0;
+
+        function openGalleryLightbox(clickedEl) {
+            const visibleEls = Array.from(galleryItems).filter(el => el.style.display !== 'none');
+            currentItems = visibleEls.map(el => ({
+                src: el.getAttribute('data-src'),
+                title: el.getAttribute('data-title'),
+                badge: el.getAttribute('data-badge')
+            }));
+            currentIndex = visibleEls.indexOf(clickedEl);
+            showLightbox();
+        }
+
+        function openBrosurLightbox(startIndex) {
+            currentItems = [
+                { src: 'brosur1.jpg', title: 'Brosur PPDB 2027/2028 — Halaman Depan', badge: 'Brosur PPDB' },
+                { src: 'brosur2.jpg', title: 'Brosur PPDB 2027/2028 — Halaman Belakang', badge: 'Brosur PPDB' }
+            ];
+            currentIndex = startIndex;
+            showLightbox();
+        }
+
+        function renderLightboxSlide() {
+            const item = currentItems[currentIndex];
+            lightboxImg.src = item.src;
+            lightboxBadge.textContent = item.badge || '';
+            lightboxCaption.textContent = item.title || '';
+            lightboxCounter.textContent = `${currentIndex + 1} / ${currentItems.length}`;
+            const showArrows = currentItems.length > 1;
+            lbPrev.style.display = showArrows ? 'flex' : 'none';
+            lbNext.style.display = showArrows ? 'flex' : 'none';
+        }
+
+        function showLightbox() {
+            renderLightboxSlide();
             lightbox.classList.remove('hidden');
             lightbox.classList.add('flex');
-            setTimeout(() => { 
-                lightbox.classList.remove('opacity-0'); 
-                lightboxImg.classList.remove('scale-95'); 
-                lightboxImg.classList.add('scale-100'); 
+            document.body.style.overflow = 'hidden';
+            setTimeout(() => {
+                lightbox.classList.remove('opacity-0');
+                lightboxImg.classList.remove('scale-95');
+                lightboxImg.classList.add('scale-100');
             }, 10);
         }
-        function closeLightbox() {
-            lightbox.classList.add('opacity-0'); 
-            lightboxImg.classList.remove('scale-100'); 
-            lightboxImg.classList.add('scale-95');
-            setTimeout(() => { lightbox.classList.add('hidden'); lightbox.classList.remove('flex'); }, 300);
+
+        function changeLightbox(step) {
+            if (currentItems.length <= 1) return;
+            currentIndex = (currentIndex + step + currentItems.length) % currentItems.length;
+            renderLightboxSlide();
         }
-        lightbox.addEventListener('click', (e) => { 
-            if (e.target === lightbox || e.target.parentElement === lightbox) { closeLightbox(); }
+
+        function closeLightbox() {
+            lightbox.classList.add('opacity-0');
+            lightboxImg.classList.remove('scale-100');
+            lightboxImg.classList.add('scale-95');
+            document.body.style.overflow = '';
+            setTimeout(() => {
+                lightbox.classList.add('hidden');
+                lightbox.classList.remove('flex');
+            }, 300);
+        }
+
+        lightbox.addEventListener('click', (e) => {
+            if (e.target === lightbox) closeLightbox();
         });
 
-        // Fitur FAQ (Buka Tutup)
+        document.addEventListener('keydown', (e) => {
+            if (lightbox.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowRight') changeLightbox(1);
+            if (e.key === 'ArrowLeft') changeLightbox(-1);
+        });
+
+        // Accordion FAQ
         function toggleFAQ(faqId, iconId) {
             const faq = document.getElementById(faqId);
             const icon = document.getElementById(iconId);
-            if (faq.classList.contains('hidden')) {
-                faq.classList.remove('hidden');
-                icon.classList.add('rotate-180');
-            } else {
-                faq.classList.add('hidden');
-                icon.classList.remove('rotate-180');
-            }
+            const isHidden = faq.classList.contains('hidden');
+            faq.classList.toggle('hidden', !isHidden);
+            icon.classList.toggle('rotate-180', isHidden);
         }
 
-        // Animasi Angka Statistik Berjalan
+        // Animasi Angka Statistik
         const counters = document.querySelectorAll('.stat-number');
-        const speed = 100;
-        
         const animateCounters = () => {
             counters.forEach(counter => {
                 const target = +counter.getAttribute('data-target');
-                const count = +counter.innerText;
-                const inc = target / speed;
-                if (count < target) {
-                    counter.innerText = Math.ceil(count + inc);
-                    setTimeout(animateCounters, 30);
-                } else {
-                    counter.innerText = target;
-                }
+                const duration = 900;
+                const startTime = performance.now();
+                const update = (now) => {
+                    const progress = Math.min((now - startTime) / duration, 1);
+                    counter.innerText = Math.ceil(progress * target);
+                    if (progress < 1) requestAnimationFrame(update);
+                    else counter.innerText = target;
+                };
+                requestAnimationFrame(update);
             });
         };
 
-        const observer = new IntersectionObserver((entries) => {
+        const statObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) {
                     animateCounters();
-                    observer.disconnect();
+                    statObserver.disconnect();
                 }
             });
-        }, { threshold: 0.5 });
-        
-        if(counters.length > 0) {
-            observer.observe(counters[0].parentElement.parentElement);
-        }
+        }, { threshold: 0.4 });
+        if (counters.length > 0) statObserver.observe(counters[0].closest('section'));
+
+        // Animasi Muncul Halus (Scroll Reveal)
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
     </script>
 </body>
 </html>
